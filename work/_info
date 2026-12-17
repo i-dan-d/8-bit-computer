@@ -1,0 +1,199 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dF:/Circuit_Design/intelFPGA_lite/20.1
+vregisterA
+Z0 !s110 1797498214
+!i10b 1
+!s100 OR4jigm<E5T`f^eK:ig?92
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Ii`6ATI^iRzHY[_^7Hg]@H2
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dF:/Circuit_Design/KICAD/8bit_computer
+w1797496373
+8F:/Circuit_Design/KICAD/8bit_computer/registerA.v
+FF:/Circuit_Design/KICAD/8bit_computer/registerA.v
+!i122 73
+Z4 L0 1 39
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1797498214.000000
+!s107 F:/Circuit_Design/KICAD/8bit_computer/registerA.v|
+!s90 -reportprogress|300|-work|work|-stats=none|F:/Circuit_Design/KICAD/8bit_computer/registerA.v|
+!i113 1
+Z7 o-work work
+Z8 tCvgOpt 0
+nregister@a
+vregisterB
+Z9 !s110 1797498215
+!i10b 1
+!s100 o@z?jFc5oTNfJno6DizBK2
+R1
+I<8M8K185HETVF12?>S]=b3
+R2
+R3
+w1797497987
+8F:/Circuit_Design/KICAD/8bit_computer/registerB.v
+FF:/Circuit_Design/KICAD/8bit_computer/registerB.v
+!i122 75
+R4
+R5
+r1
+!s85 0
+31
+Z10 !s108 1797498215.000000
+!s107 F:/Circuit_Design/KICAD/8bit_computer/registerB.v|
+!s90 -reportprogress|300|-work|work|-stats=none|F:/Circuit_Design/KICAD/8bit_computer/registerB.v|
+!i113 1
+R7
+R8
+nregister@b
+vsn74ls173
+R0
+!i10b 1
+!s100 Pa10^MB<1;Eg4[JXPNehn2
+R1
+IR_^ZXbK`1WO>4^z^Pk^:^3
+R2
+R3
+w1797498202
+8F:/Circuit_Design/KICAD/8bit_computer/sn74ls173.v
+FF:/Circuit_Design/KICAD/8bit_computer/sn74ls173.v
+!i122 71
+L0 1 21
+R5
+r1
+!s85 0
+31
+R6
+!s107 F:/Circuit_Design/KICAD/8bit_computer/sn74ls173.v|
+!s90 -reportprogress|300|-work|work|-stats=none|F:/Circuit_Design/KICAD/8bit_computer/sn74ls173.v|
+!i113 1
+R7
+R8
+vsn74ls245
+R0
+!i10b 1
+!s100 mGmMba:29bcA6dP>m^NEz2
+R1
+IFGGDX`4[k0BJfc4jV9@V[2
+R2
+R3
+w1797498148
+8F:\Circuit_Design\KICAD\8bit_computer\sn74ls245.v
+FF:\Circuit_Design\KICAD\8bit_computer\sn74ls245.v
+!i122 69
+L0 1 11
+R5
+r1
+!s85 0
+31
+R6
+!s107 F:\Circuit_Design\KICAD\8bit_computer\sn74ls245.v|
+!s90 -reportprogress|300|-work|work|-stats=none|F:\Circuit_Design\KICAD\8bit_computer\sn74ls245.v|
+!i113 1
+R7
+R8
+vtb_registerA
+R0
+!i10b 1
+!s100 O@bh2;3^=TBza6E3bfKCg3
+R1
+I]9HQ4C6RbI=A76?6UkiCD1
+R2
+R3
+w1797497924
+8F:\Circuit_Design\KICAD\8bit_computer\tb_registerA.v
+FF:\Circuit_Design\KICAD\8bit_computer\tb_registerA.v
+!i122 74
+L0 3 82
+R5
+r1
+!s85 0
+31
+R6
+!s107 F:\Circuit_Design\KICAD\8bit_computer\tb_registerA.v|
+!s90 -reportprogress|300|-work|work|-stats=none|F:\Circuit_Design\KICAD\8bit_computer\tb_registerA.v|
+!i113 1
+R7
+R8
+ntb_register@a
+vtb_registerB
+R9
+!i10b 1
+!s100 hD<8GBdhEmCIY^7iG^D__3
+R1
+IH_YAbPhD:jLDJd?YiF8jB1
+R2
+R3
+w1797497877
+8F:\Circuit_Design\KICAD\8bit_computer\tb_registerB.v
+FF:\Circuit_Design\KICAD\8bit_computer\tb_registerB.v
+!i122 76
+L0 4 83
+R5
+r1
+!s85 0
+31
+R10
+!s107 F:\Circuit_Design\KICAD\8bit_computer\tb_registerB.v|
+!s90 -reportprogress|300|-work|work|-stats=none|F:\Circuit_Design\KICAD\8bit_computer\tb_registerB.v|
+!i113 1
+R7
+R8
+ntb_register@b
+vtb_sn74ls173
+R0
+!i10b 1
+!s100 eKRiQ:j3nVMOJHK^e3L440
+R1
+Ico56VF]7M<BnGXL7cGD@j1
+R2
+R3
+w1797498068
+8F:/Circuit_Design/KICAD/8bit_computer/tb_sn74ls173.v
+FF:/Circuit_Design/KICAD/8bit_computer/tb_sn74ls173.v
+!i122 72
+L0 3 65
+R5
+r1
+!s85 0
+31
+R6
+!s107 F:/Circuit_Design/KICAD/8bit_computer/tb_sn74ls173.v|
+!s90 -reportprogress|300|-work|work|-stats=none|F:/Circuit_Design/KICAD/8bit_computer/tb_sn74ls173.v|
+!i113 1
+R7
+R8
+vtb_sn74ls245
+R0
+!i10b 1
+!s100 7f39Af<m8nFNMa3I2M5KB1
+R1
+IkofKZoVz<BYkNkOMU<me41
+R2
+R3
+w1797498176
+8F:/Circuit_Design/KICAD/8bit_computer/tb_sn74ls245.v
+FF:/Circuit_Design/KICAD/8bit_computer/tb_sn74ls245.v
+!i122 70
+L0 3 41
+R5
+r1
+!s85 0
+31
+R6
+!s107 F:/Circuit_Design/KICAD/8bit_computer/tb_sn74ls245.v|
+!s90 -reportprogress|300|-work|work|-stats=none|F:/Circuit_Design/KICAD/8bit_computer/tb_sn74ls245.v|
+!i113 1
+R7
+R8

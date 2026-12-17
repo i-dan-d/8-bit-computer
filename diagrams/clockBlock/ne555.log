@@ -1,0 +1,18 @@
+LTspice 26.0.2 for Windows
+Circuit: F:\Circuit_Design\KICAD\8bit_computer\diagrams\clockBlock\ne555.net
+Start Time: Sat Oct 31 19:36:05 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+WARNING: Node halt is floating.
+
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.115 seconds.
+
+Files loaded:
+F:\Circuit_Design\KICAD\8bit_computer\diagrams\clockBlock\ne555.net
+C:\Users\dangd\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\dangd\AppData\Local\LTspice\lib\sub\NE555.sub
+
