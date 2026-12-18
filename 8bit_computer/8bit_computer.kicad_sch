@@ -6719,7 +6719,7 @@
 			)
 		)
 		(pin "IR_4" output
-			(at 76.2 171.45 180)
+			(at 76.2 166.37 180)
 			(uuid "dbaa3b9a-a228-4bb0-b793-d832b0b6e8cf")
 			(effects
 				(font
@@ -6739,7 +6739,7 @@
 			)
 		)
 		(pin "IR_6" output
-			(at 76.2 166.37 180)
+			(at 76.2 171.45 180)
 			(uuid "24187b80-10e9-4868-9bf1-95988f9f15c0")
 			(effects
 				(font
@@ -7289,7 +7289,7 @@
 				(justify left)
 			)
 		)
-		(pin "CF" input
+		(pin "CF" output
 			(at 228.6 132.08 0)
 			(uuid "460f088b-e9b1-4220-9982-742d5acd1872")
 			(effects

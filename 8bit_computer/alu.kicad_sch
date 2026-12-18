@@ -8072,7 +8072,7 @@
 		(uuid "cd296d1f-1707-4d69-b417-0443af8bb94b")
 	)
 	(hierarchical_label "CF"
-		(shape input)
+		(shape output)
 		(at 59.69 39.37 0)
 		(effects
 			(font
