@@ -3,8 +3,7 @@
 # Keep this file and the selected project folders.
 !.gitignore
 !/8bit_computer/
-!/diagrams/
-!/work/
+!/Verilog/
 
 # Ignore the video folder (both spellings).
 /Videos/

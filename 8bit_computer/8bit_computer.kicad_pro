@@ -398,6 +398,12 @@
           "label": "Sim.Pins",
           "name": "Sim.Pins",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -448,7 +454,7 @@
         "uuid": "9830f6fb-70c7-479e-8c1b-461a155330da"
       }
     ],
-    "used_designators": "#PWR1-109,C1-20,D1-85,R1-107,SW1-8,U1-66",
+    "used_designators": "#PWR1-110,C1-20,D1-85,R1-107,SW1-8,U1-66",
     "variants": []
   },
   "sheets": [
