@@ -1,6 +1,7 @@
 m255
 K4
 z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
 13
 !s112 1.1
 !i10d 8192
@@ -8,3 +9,72 @@ z2
 !i10f 100
 cModel Technology
 dF:/Circuit_Design/intelFPGA_lite/20.1
+vsn74ls00
+!s110 1797842768
+!i10b 1
+!s100 U0OIjMSZUHNBj<IRoN8m^0
+Z0 !s11b Dg1SIo80bB@j0V0VzS_@n1
+If<4TXK:g8W9eXM<4@eYi=3
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dF:/Circuit_Design/KICAD/8bit_computer/Verilog
+w1797842765
+8F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls00.v
+FF:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls00.v
+!i122 0
+L0 6 20
+Z3 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1797842768.000000
+!s107 F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls00.v|
+!s90 -reportprogress|300|-work|work|-stats=none|F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls00.v|
+!i113 1
+Z4 o-work work
+Z5 tCvgOpt 0
+vtb_sn74ls00
+!s110 1798095065
+!i10b 1
+!s100 NmaD:S5<im>0lB:Ffk`lD0
+R0
+I5Wh6d_hnDD`<dIPTUL7g;1
+R1
+R2
+w1797908237
+8F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls00.v
+FF:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls00.v
+!i122 11
+L0 38 308
+R3
+r1
+!s85 0
+31
+!s108 1798095065.000000
+!s107 F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls00.v|
+!s90 -reportprogress|300|-work|work|-stats=none|F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls00.v|
+!i113 1
+R4
+R5
+vtb_sn74ls00_basic
+!s110 1798106297
+!i10b 1
+!s100 ZdFm:U9SzGna`K^Y>n6S:3
+R0
+Imb==R^FlUMb?F;0=nYMK03
+R1
+R2
+w1798104962
+8F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls00_basic.v
+FF:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls00_basic.v
+!i122 20
+L0 4 223
+R3
+r1
+!s85 0
+31
+!s108 1798106296.000000
+!s107 F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls00_basic.v|
+!s90 -reportprogress|300|-work|work|-stats=none|F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls00_basic.v|
+!i113 1
+R4
+R5

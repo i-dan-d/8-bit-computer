@@ -1,0 +1,16 @@
+`timescale 1ns/1ps
+`default_nettype none
+module tb_sn74ls00;
+	// 1 signal and counter
+	reg [3:0] a, b;
+	wire [3:0] y;
+	integer checks, errors;
+	// 2 DUT (Design under test
+	sn74ls00 dut(
+		.a1(a[0]), .b1(b[0]), .y1(y[0]),
+		.a2(a[1]), .b2(b[1]), .y2(y[1]),
+		.a3(a[2]), .b3(b[2]), .y3(y[2]),
+		.a4(a[3]), .b4(b[3]), .y4(y[3])
+);
+endmodule
+`defualt_nettype wire

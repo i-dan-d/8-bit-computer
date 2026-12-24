@@ -7750,7 +7750,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0a021b4b-5841-4433-9768-edb7435bb865")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR095"
 			(at 48.26 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -7810,7 +7810,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "#PWR077")
+					(reference "#PWR095")
 					(unit 1)
 				)
 			)
@@ -7827,7 +7827,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0c1da3c5-9c54-4f69-89b3-bf48e840af85")
-		(property "Reference" "R80"
+		(property "Reference" "R90"
 			(at 85.598 263.398 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7891,7 +7891,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R80")
+					(reference "R90")
 					(unit 1)
 				)
 			)
@@ -7908,7 +7908,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "10c8324b-a834-4db1-8dd1-69adfb33b2e3")
-		(property "Reference" "U35"
+		(property "Reference" "U61"
 			(at 236.982 141.732 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8006,7 +8006,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "U35")
+					(reference "U61")
 					(unit 1)
 				)
 			)
@@ -8023,7 +8023,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "137222b9-2c2b-4056-b08e-8007bea1c8da")
-		(property "Reference" "R94"
+		(property "Reference" "R107"
 			(at 174.498 263.398 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8087,7 +8087,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R94")
+					(reference "R107")
 					(unit 1)
 				)
 			)
@@ -8104,7 +8104,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "184ca8ef-a940-4ec0-984c-b74159f1bfff")
-		(property "Reference" "R89"
+		(property "Reference" "R102"
 			(at 142.748 263.398 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8168,7 +8168,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R89")
+					(reference "R102")
 					(unit 1)
 				)
 			)
@@ -8185,7 +8185,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1baa2003-3f64-4395-bdf1-3e25d42d6b96")
-		(property "Reference" "D74"
+		(property "Reference" "D85"
 			(at 174.244 250.952 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8260,7 +8260,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D74")
+					(reference "D85")
 					(unit 1)
 				)
 			)
@@ -8277,7 +8277,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1bb9478a-69e2-4270-8fd9-68eeebc3b8bf")
-		(property "Reference" "D67"
+		(property "Reference" "D78"
 			(at 129.794 250.952 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8352,7 +8352,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D67")
+					(reference "D78")
 					(unit 1)
 				)
 			)
@@ -8370,7 +8370,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1d071452-1ebb-47c9-ba40-cb3d20e90d09")
-		(property "Reference" "#PWR081"
+		(property "Reference" "#PWR0103"
 			(at 80.01 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -8431,7 +8431,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "#PWR081")
+					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -8448,7 +8448,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "20e3fa45-a633-4d26-9264-e1b07540b93e")
-		(property "Reference" "R85"
+		(property "Reference" "R98"
 			(at 117.348 263.398 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8512,7 +8512,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R85")
+					(reference "R98")
 					(unit 1)
 				)
 			)
@@ -8529,7 +8529,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "21f9639b-467f-4d59-8deb-c12303494606")
-		(property "Reference" "U32"
+		(property "Reference" "U58"
 			(at 236.982 115.062 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8627,7 +8627,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "U32")
+					(reference "U58")
 					(unit 1)
 				)
 			)
@@ -8644,7 +8644,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "223e66d6-42eb-41b6-ac44-c9935d43692d")
-		(property "Reference" "U31"
+		(property "Reference" "U57"
 			(at 236.982 106.172 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8742,7 +8742,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "U31")
+					(reference "U57")
 					(unit 1)
 				)
 			)
@@ -8759,7 +8759,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2376f32b-a774-451c-8404-3b4ac77cad00")
-		(property "Reference" "U39"
+		(property "Reference" "U65"
 			(at 238.252 198.882 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8857,7 +8857,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "U39")
+					(reference "U65")
 					(unit 1)
 				)
 			)
@@ -8874,7 +8874,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "24248e46-bdb3-4099-99c9-e2a9943f7675")
-		(property "Reference" "U38"
+		(property "Reference" "U64"
 			(at 238.252 189.992 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8972,7 +8972,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "U38")
+					(reference "U64")
 					(unit 1)
 				)
 			)
@@ -8990,7 +8990,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2596f39e-1e6d-4a25-a31e-88684ea55ae8")
-		(property "Reference" "#PWR076"
+		(property "Reference" "#PWR0100"
 			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -9050,7 +9050,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "#PWR076")
+					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -9067,7 +9067,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "27eb77dc-a3d9-41c1-b56d-6afcfff08047")
-		(property "Reference" "R84"
+		(property "Reference" "R97"
 			(at 110.998 263.398 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9131,7 +9131,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R84")
+					(reference "R97")
 					(unit 1)
 				)
 			)
@@ -9148,7 +9148,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a303ed7-85db-4ca2-bc69-475afc40e8a5")
-		(property "Reference" "SWB"
+		(property "Reference" "SWB1"
 			(at 46.99 176.784 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9210,7 +9210,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "SWB")
+					(reference "SWB1")
 					(unit 1)
 				)
 			)
@@ -9227,7 +9227,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2b6364fc-b3f4-4dcd-8e25-fdc7e63551ef")
-		(property "Reference" "D73"
+		(property "Reference" "D84"
 			(at 167.894 250.952 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9302,7 +9302,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D73")
+					(reference "D84")
 					(unit 1)
 				)
 			)
@@ -9320,7 +9320,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2c97433f-805c-4555-b10c-7617ce80296c")
-		(property "Reference" "#PWR084"
+		(property "Reference" "#PWR098"
 			(at 54.61 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -9380,7 +9380,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "#PWR084")
+					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -9398,7 +9398,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2cd94c48-b89b-4c83-91d4-c42b1a3840ca")
-		(property "Reference" "U19"
+		(property "Reference" "U55"
 			(at 144.3833 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9540,7 +9540,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "U19")
+					(reference "U55")
 					(unit 1)
 				)
 			)
@@ -9557,7 +9557,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "347fc520-f8ec-4e37-abc2-c6832696d201")
-		(property "Reference" "R83"
+		(property "Reference" "R96"
 			(at 104.648 263.398 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9621,7 +9621,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R83")
+					(reference "R96")
 					(unit 1)
 				)
 			)
@@ -9638,7 +9638,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "34b15f87-eec9-4538-99b3-06c1ed99eb2f")
-		(property "Reference" "R76"
+		(property "Reference" "R87"
 			(at 63.5 79.248 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9700,7 +9700,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R76")
+					(reference "R87")
 					(unit 1)
 				)
 			)
@@ -9717,7 +9717,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3598d0b8-cf61-4822-a99b-b64d9212afaa")
-		(property "Reference" "D71"
+		(property "Reference" "D82"
 			(at 155.194 250.952 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9792,7 +9792,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D71")
+					(reference "D82")
 					(unit 1)
 				)
 			)
@@ -9809,7 +9809,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "38694015-65d1-4aea-b915-b42bbfdf9d7a")
-		(property "Reference" "R91"
+		(property "Reference" "R104"
 			(at 155.448 263.398 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9873,7 +9873,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R91")
+					(reference "R104")
 					(unit 1)
 				)
 			)
@@ -9890,7 +9890,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3b9c4447-08cd-41c0-b415-037f13e629af")
-		(property "Reference" "D54"
+		(property "Reference" "D62"
 			(at 50.8 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9963,7 +9963,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D54")
+					(reference "D62")
 					(unit 1)
 				)
 			)
@@ -9980,7 +9980,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3c0cb1dd-d177-4eca-b4e0-fbbfc38de21b")
-		(property "Reference" "R78"
+		(property "Reference" "R89"
 			(at 79.248 263.398 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10044,7 +10044,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R78")
+					(reference "R89")
 					(unit 1)
 				)
 			)
@@ -10061,7 +10061,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3e77926f-49a8-4c28-be31-0b98e72ec00a")
-		(property "Reference" "D63"
+		(property "Reference" "D74"
 			(at 104.394 250.952 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10136,7 +10136,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D63")
+					(reference "D74")
 					(unit 1)
 				)
 			)
@@ -10153,7 +10153,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ef7bfc0-4e49-4b93-803e-6435e3b8e12d")
-		(property "Reference" "R93"
+		(property "Reference" "R106"
 			(at 168.148 263.398 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10217,7 +10217,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R93")
+					(reference "R106")
 					(unit 1)
 				)
 			)
@@ -10234,7 +10234,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "40926a6b-e7e3-4d52-b3fe-8769603bc1a7")
-		(property "Reference" "R72"
+		(property "Reference" "R93"
 			(at 88.9 89.408 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10296,7 +10296,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R72")
+					(reference "R93")
 					(unit 1)
 				)
 			)
@@ -10313,7 +10313,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "448fffdd-7057-4e81-90ae-11ba4e196395")
-		(property "Reference" "D60"
+		(property "Reference" "D68"
 			(at 85.344 250.952 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10388,7 +10388,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D60")
+					(reference "D68")
 					(unit 1)
 				)
 			)
@@ -10405,7 +10405,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "49470ca3-588e-4283-941b-abadb124aec8")
-		(property "Reference" "U36"
+		(property "Reference" "U62"
 			(at 238.252 164.592 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10503,7 +10503,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "U36")
+					(reference "U62")
 					(unit 1)
 				)
 			)
@@ -10520,7 +10520,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4a0e835a-28b8-4ab3-ba87-c3f2d0f89601")
-		(property "Reference" "U29"
+		(property "Reference" "U52"
 			(at 73.6517 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10618,7 +10618,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "U29")
+					(reference "U52")
 					(unit 1)
 				)
 			)
@@ -10635,7 +10635,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4b5e60b2-8e21-415e-aef1-d9a8a9cff2ca")
-		(property "Reference" "D65"
+		(property "Reference" "D76"
 			(at 117.094 250.952 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10710,7 +10710,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D65")
+					(reference "D76")
 					(unit 1)
 				)
 			)
@@ -10728,7 +10728,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c74a63d-a8fc-4400-97dc-be23c4966035")
-		(property "Reference" "#PWR0110"
+		(property "Reference" "#PWR096"
 			(at 52.07 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -10789,7 +10789,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "#PWR0110")
+					(reference "#PWR096")
 					(unit 1)
 				)
 			)
@@ -10807,7 +10807,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4f376f9e-5ed8-4fe3-bb3d-934017bc62e6")
-		(property "Reference" "#PWR082"
+		(property "Reference" "#PWR0109"
 			(at 129.54 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -10868,7 +10868,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "#PWR082")
+					(reference "#PWR0109")
 					(unit 1)
 				)
 			)
@@ -10885,7 +10885,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "51776776-fa31-483d-8188-83a3c740dc47")
-		(property "Reference" "D55"
+		(property "Reference" "D63"
 			(at 50.8 68.834 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10958,7 +10958,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D55")
+					(reference "D63")
 					(unit 1)
 				)
 			)
@@ -10976,7 +10976,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "61b5932b-1ffe-41e4-a463-70960a502835")
-		(property "Reference" "#PWR078"
+		(property "Reference" "#PWR0105"
 			(at 87.63 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -11036,7 +11036,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "#PWR078")
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -11054,7 +11054,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "61e44f9d-0913-4947-999b-31edfaa88782")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR0106"
 			(at 100.33 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -11114,7 +11114,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "#PWR071")
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -11131,7 +11131,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6505e73d-fb17-430d-91d1-612e9a9c81a5")
-		(property "Reference" "U33"
+		(property "Reference" "U59"
 			(at 236.982 123.952 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11229,7 +11229,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "U33")
+					(reference "U59")
 					(unit 1)
 				)
 			)
@@ -11247,7 +11247,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "66686a12-fd49-4a93-b2da-15a97a20c3f6")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR097"
 			(at 53.34 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -11307,7 +11307,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "#PWR073")
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -11325,7 +11325,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a78a3ab-6069-44d1-b392-3a107c191e36")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR0108"
 			(at 125.73 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -11385,7 +11385,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "#PWR070")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -11403,7 +11403,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6c25adc9-39f1-4a8b-bd2d-4eaf6847ade2")
-		(property "Reference" "#PWR079"
+		(property "Reference" "#PWR0101"
 			(at 71.12 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11464,7 +11464,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "#PWR079")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -11481,7 +11481,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6ec3f764-3b30-4713-9811-e7d9c7e4e753")
-		(property "Reference" "R88"
+		(property "Reference" "R101"
 			(at 136.398 263.398 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11545,7 +11545,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R88")
+					(reference "R101")
 					(unit 1)
 				)
 			)
@@ -11562,7 +11562,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6ed341d1-5890-4ef5-8889-facfe10d7a60")
-		(property "Reference" "D62"
+		(property "Reference" "D73"
 			(at 98.044 250.952 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11637,7 +11637,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D62")
+					(reference "D73")
 					(unit 1)
 				)
 			)
@@ -11655,7 +11655,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "73e8ae73-d646-4e31-ad2b-b142499cb4c8")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR099"
 			(at 54.61 270.51 0)
 			(hide yes)
 			(show_name no)
@@ -11716,7 +11716,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "#PWR083")
+					(reference "#PWR099")
 					(unit 1)
 				)
 			)
@@ -11733,7 +11733,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7503439e-fea5-4434-a69e-1989ad9251e8")
-		(property "Reference" "R73"
+		(property "Reference" "R84"
 			(at 63.5 64.008 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11795,7 +11795,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R73")
+					(reference "R84")
 					(unit 1)
 				)
 			)
@@ -11812,7 +11812,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "76548ee5-34bf-4b12-8e22-bfb1c7463338")
-		(property "Reference" "U37"
+		(property "Reference" "U63"
 			(at 238.252 176.022 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11910,7 +11910,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "U37")
+					(reference "U63")
 					(unit 1)
 				)
 			)
@@ -11928,7 +11928,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "77cf9871-f50a-41d2-a2cc-eed7aabe712a")
-		(property "Reference" "U18"
+		(property "Reference" "U54"
 			(at 144.3833 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12070,7 +12070,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "U18")
+					(reference "U54")
 					(unit 1)
 				)
 			)
@@ -12087,7 +12087,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "79b5acef-2396-4ebd-a92f-7db622cde4d7")
-		(property "Reference" "D70"
+		(property "Reference" "D81"
 			(at 148.844 250.952 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12162,7 +12162,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D70")
+					(reference "D81")
 					(unit 1)
 				)
 			)
@@ -12179,7 +12179,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7b7c0b05-e6d2-4553-b95c-f4ab50dd1ac5")
-		(property "Reference" "D59"
+		(property "Reference" "D67"
 			(at 78.994 250.952 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12254,7 +12254,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D59")
+					(reference "D67")
 					(unit 1)
 				)
 			)
@@ -12272,7 +12272,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7dd1e7d9-1f17-4685-8a69-1278dcdd1e55")
-		(property "Reference" "U26"
+		(property "Reference" "U50"
 			(at 54.6183 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12370,7 +12370,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "U26")
+					(reference "U50")
 					(unit 1)
 				)
 			)
@@ -12387,7 +12387,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "81a29783-c513-40e8-b236-27ee2e86eac3")
-		(property "Reference" "D72"
+		(property "Reference" "D83"
 			(at 161.544 250.952 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12462,7 +12462,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D72")
+					(reference "D83")
 					(unit 1)
 				)
 			)
@@ -12480,7 +12480,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "836b3ee7-977f-4e2b-af00-44252eedbb9b")
-		(property "Reference" "C13"
+		(property "Reference" "C19"
 			(at 63.5 255.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12544,7 +12544,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "C13")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -12562,7 +12562,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "84153be6-1c8c-4857-a3f2-eef7a63c19ac")
-		(property "Reference" "C12"
+		(property "Reference" "C18"
 			(at 52.07 255.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12626,7 +12626,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "C12")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -12643,7 +12643,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8babaf38-3b0e-40c7-85be-facf23f66515")
-		(property "Reference" "D52"
+		(property "Reference" "D71"
 			(at 100.33 82.804 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12716,7 +12716,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D52")
+					(reference "D71")
 					(unit 1)
 				)
 			)
@@ -12733,7 +12733,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8eb66086-b013-4b3b-9f5a-abe94ba8a27e")
-		(property "Reference" "R86"
+		(property "Reference" "R99"
 			(at 123.698 263.398 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12797,7 +12797,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R86")
+					(reference "R99")
 					(unit 1)
 				)
 			)
@@ -12814,7 +12814,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "904acc3e-011e-456f-ae1a-a154a8718493")
-		(property "Reference" "R77"
+		(property "Reference" "R88"
 			(at 63.5 84.328 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12876,7 +12876,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R77")
+					(reference "R88")
 					(unit 1)
 				)
 			)
@@ -12893,7 +12893,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "93fb4f1f-d366-40d2-87ba-cc8a9d13c39a")
-		(property "Reference" "D61"
+		(property "Reference" "D69"
 			(at 91.694 250.952 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12968,7 +12968,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D61")
+					(reference "D69")
 					(unit 1)
 				)
 			)
@@ -12985,7 +12985,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "94afee56-132b-4e39-89d2-6bcff7558af1")
-		(property "Reference" "D51"
+		(property "Reference" "D70"
 			(at 100.33 76.454 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13058,7 +13058,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D51")
+					(reference "D70")
 					(unit 1)
 				)
 			)
@@ -13075,7 +13075,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9510772f-9942-4014-97fb-1945811258bc")
-		(property "Reference" "R75"
+		(property "Reference" "R86"
 			(at 63.5 74.168 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13137,7 +13137,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R75")
+					(reference "R86")
 					(unit 1)
 				)
 			)
@@ -13154,7 +13154,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9822d5a2-bf5f-4767-8990-144e01e2f836")
-		(property "Reference" "R81"
+		(property "Reference" "R94"
 			(at 91.948 263.398 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13218,7 +13218,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R81")
+					(reference "R94")
 					(unit 1)
 				)
 			)
@@ -13235,7 +13235,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9a71f612-d7f4-4cda-ba17-d65aef01bc9c")
-		(property "Reference" "D57"
+		(property "Reference" "D65"
 			(at 50.8 78.994 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13308,7 +13308,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D57")
+					(reference "D65")
 					(unit 1)
 				)
 			)
@@ -13325,7 +13325,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a0ba220c-f932-48b7-b0bf-557be26a08a0")
-		(property "Reference" "U28"
+		(property "Reference" "U49"
 			(at 48.2517 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13423,7 +13423,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "U28")
+					(reference "U49")
 					(unit 1)
 				)
 			)
@@ -13441,7 +13441,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b1a9e987-4a32-45a9-a775-b78716d5968f")
-		(property "Reference" "U25"
+		(property "Reference" "U51"
 			(at 66.9133 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13547,7 +13547,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "U25")
+					(reference "U51")
 					(unit 1)
 				)
 			)
@@ -13565,7 +13565,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b355f1c4-f524-4724-bdfb-586815d41975")
-		(property "Reference" "#PWR080"
+		(property "Reference" "#PWR094"
 			(at 36.83 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -13626,7 +13626,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "#PWR080")
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -13643,7 +13643,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b4c043ab-026d-4f7b-ab0b-a91a8f7231a7")
-		(property "Reference" "D66"
+		(property "Reference" "D77"
 			(at 123.444 250.952 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13718,7 +13718,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D66")
+					(reference "D77")
 					(unit 1)
 				)
 			)
@@ -13735,7 +13735,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b5b297ec-a200-48a2-b245-579ba084ea32")
-		(property "Reference" "U34"
+		(property "Reference" "U60"
 			(at 236.982 132.842 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13833,7 +13833,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "U34")
+					(reference "U60")
 					(unit 1)
 				)
 			)
@@ -13850,7 +13850,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb98145a-70f6-48f6-872b-0df4a0022106")
-		(property "Reference" "D68"
+		(property "Reference" "D79"
 			(at 136.144 250.952 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13925,7 +13925,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D68")
+					(reference "D79")
 					(unit 1)
 				)
 			)
@@ -13943,7 +13943,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c21f9735-b1e5-49b3-baa1-4b4eb2049501")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR0107"
 			(at 100.33 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -14003,7 +14003,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "#PWR072")
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
@@ -14020,7 +14020,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c56b826f-ceee-4f2f-b7b0-dd0a3cba6964")
-		(property "Reference" "R79"
+		(property "Reference" "R83"
 			(at 39.116 216.154 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14084,7 +14084,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R79")
+					(reference "R83")
 					(unit 1)
 				)
 			)
@@ -14101,7 +14101,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c5886bcc-2b6d-4c08-9ac6-ff75b67c8da6")
-		(property "Reference" "U30"
+		(property "Reference" "U56"
 			(at 236.982 93.472 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14199,7 +14199,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "U30")
+					(reference "U56")
 					(unit 1)
 				)
 			)
@@ -14216,7 +14216,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c63b2295-2191-4218-9999-5af567bf637f")
-		(property "Reference" "D53"
+		(property "Reference" "D72"
 			(at 100.33 89.154 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14289,7 +14289,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D53")
+					(reference "D72")
 					(unit 1)
 				)
 			)
@@ -14306,7 +14306,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c673d6c9-fddb-45d4-83a7-f980ddb06be5")
-		(property "Reference" "R74"
+		(property "Reference" "R85"
 			(at 63.5 69.088 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14368,7 +14368,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R74")
+					(reference "R85")
 					(unit 1)
 				)
 			)
@@ -14385,7 +14385,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c67d1569-209a-41e5-a5f8-632024b86e86")
-		(property "Reference" "R92"
+		(property "Reference" "R105"
 			(at 161.798 263.398 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14449,7 +14449,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R92")
+					(reference "R105")
 					(unit 1)
 				)
 			)
@@ -14466,7 +14466,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c7ad0495-2ef4-4467-ae23-334d0b0d79b7")
-		(property "Reference" "R71"
+		(property "Reference" "R92"
 			(at 88.9 83.058 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14528,7 +14528,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R71")
+					(reference "R92")
 					(unit 1)
 				)
 			)
@@ -14545,7 +14545,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d08bae56-6abf-4732-bea4-747b17f683ce")
-		(property "Reference" "D56"
+		(property "Reference" "D64"
 			(at 50.8 73.914 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14618,7 +14618,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D56")
+					(reference "D64")
 					(unit 1)
 				)
 			)
@@ -14635,7 +14635,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d1fd083a-67e5-4675-b70c-f347bb16bbb4")
-		(property "Reference" "R90"
+		(property "Reference" "R103"
 			(at 149.098 263.398 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14699,7 +14699,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R90")
+					(reference "R103")
 					(unit 1)
 				)
 			)
@@ -14716,7 +14716,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d631d129-69c9-40c7-a53f-6e73bf4ce280")
-		(property "Reference" "D58"
+		(property "Reference" "D66"
 			(at 50.8 84.074 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14789,7 +14789,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D58")
+					(reference "D66")
 					(unit 1)
 				)
 			)
@@ -14807,7 +14807,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "db8005f2-965c-466e-aa1d-e8b6231b6434")
-		(property "Reference" "#PWR075"
+		(property "Reference" "#PWR0104"
 			(at 87.63 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -14867,7 +14867,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "#PWR075")
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -14884,7 +14884,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dd4fcf41-d7dc-4339-82b5-2b9716c1fd43")
-		(property "Reference" "R82"
+		(property "Reference" "R95"
 			(at 98.298 263.398 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14948,7 +14948,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R82")
+					(reference "R95")
 					(unit 1)
 				)
 			)
@@ -14965,7 +14965,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e251d557-777d-4e51-9558-188642b48f4e")
-		(property "Reference" "U40"
+		(property "Reference" "U66"
 			(at 238.252 207.772 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15063,7 +15063,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "U40")
+					(reference "U66")
 					(unit 1)
 				)
 			)
@@ -15081,7 +15081,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e474f3fd-798b-420f-bea9-c329a00064fd")
-		(property "Reference" "#PWR074"
+		(property "Reference" "#PWR0102"
 			(at 72.39 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -15141,7 +15141,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "#PWR074")
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -15158,7 +15158,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e9a6fb5f-297e-47d7-86cb-9443415b3856")
-		(property "Reference" "R87"
+		(property "Reference" "R100"
 			(at 130.048 263.398 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15222,7 +15222,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R87")
+					(reference "R100")
 					(unit 1)
 				)
 			)
@@ -15241,7 +15241,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "efc26e38-a09b-4d64-ba36-169b043d68af")
-		(property "Reference" "U21"
+		(property "Reference" "U53"
 			(at 90.7481 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15347,7 +15347,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "U21")
+					(reference "U53")
 					(unit 1)
 				)
 			)
@@ -15364,7 +15364,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f037484c-a0ef-4501-8638-33ffc10c3d28")
-		(property "Reference" "D69"
+		(property "Reference" "D80"
 			(at 142.494 250.952 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15439,7 +15439,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D69")
+					(reference "D80")
 					(unit 1)
 				)
 			)
@@ -15456,7 +15456,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa4216d4-873e-4395-8b61-b9c1e7fe948c")
-		(property "Reference" "D64"
+		(property "Reference" "D75"
 			(at 110.744 250.952 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15531,7 +15531,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "D64")
+					(reference "D75")
 					(unit 1)
 				)
 			)
@@ -15548,7 +15548,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fb39ab49-4356-44ed-b3d0-c1eddb240d35")
-		(property "Reference" "R70"
+		(property "Reference" "R91"
 			(at 88.9 76.708 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15610,7 +15610,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "R70")
+					(reference "R91")
 					(unit 1)
 				)
 			)
@@ -15628,7 +15628,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fb530710-9f77-4bfe-8280-5f73e8cc9b72")
-		(property "Reference" "U27"
+		(property "Reference" "U48"
 			(at 40.64 154.9482 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15728,7 +15728,7 @@
 		(instances
 			(project "8bit_computer"
 				(path "/9830f6fb-70c7-479e-8c1b-461a155330da/daf8f806-b2ed-44f8-940d-34e5a75a20f6"
-					(reference "U27")
+					(reference "U48")
 					(unit 1)
 				)
 			)

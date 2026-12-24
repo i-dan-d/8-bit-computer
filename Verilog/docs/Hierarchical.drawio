@@ -521,7 +521,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="XGtsfUECh_LZbiy55Cbr" name="Progem Counter">
-    <mxGraphModel dx="1517" dy="1173" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1414" dy="848" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -540,7 +540,7 @@
         <mxCell id="wPxmt9seW1u-MQS1kz2e-7" parent="1" style="whiteSpace=wrap;html=1;align=left;" value="inout wire [7:0] A&lt;div&gt;inout wire [7:0] B&lt;/div&gt;&lt;div&gt;input wire Dir&lt;/div&gt;&lt;div&gt;input wire !CE_n&lt;br&gt;&lt;div&gt;---------------------------&lt;/div&gt;&lt;div&gt;&amp;nbsp;A[7:4]-&amp;gt;BUS[0:3]&lt;/div&gt;&lt;/div&gt;&lt;div&gt;B[7:4] -&amp;gt; Q[0:3]*161&lt;/div&gt;&lt;div&gt;B[3:0] -&amp;gt; Gnd&lt;/div&gt;&lt;div&gt;CE_n -&amp;gt; CO_n&lt;/div&gt;&lt;div&gt;Dir -&amp;gt; Gnd&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="165" width="110" x="105" y="560" as="geometry" />
         </mxCell>
-        <mxCell id="wPxmt9seW1u-MQS1kz2e-8" parent="1" style="whiteSpace=wrap;html=1;align=left;" value="input wire MR_n&lt;div&gt;input wire Cp&lt;/div&gt;&lt;div&gt;input wire CET&lt;/div&gt;&lt;div&gt;input wire CEP&lt;/div&gt;&lt;div&gt;input wire PE_n&lt;/div&gt;&lt;div&gt;input wire [3:0] D&lt;/div&gt;&lt;div&gt;output wire [3:0] Q&lt;/div&gt;&lt;div&gt;output wire TC&lt;br&gt;&lt;div&gt;---------------------------&lt;/div&gt;&lt;div&gt;&amp;nbsp;MR_n -&amp;gt; CLR_n&lt;/div&gt;&lt;/div&gt;&lt;div&gt;CP -&amp;gt; CLK&lt;/div&gt;&lt;div&gt;CET -&amp;gt; CE&lt;/div&gt;&lt;div&gt;CEP -&amp;gt; CE&lt;/div&gt;&lt;div&gt;PE_n -&amp;gt; J_n&lt;/div&gt;&lt;div&gt;D[3:0] -&amp;gt; BUS[0:3]&lt;/div&gt;&lt;div&gt;Q[3:0] -&amp;gt; B[4:7]*245&lt;/div&gt;" vertex="1">
+        <mxCell id="wPxmt9seW1u-MQS1kz2e-8" parent="1" style="whiteSpace=wrap;html=1;align=left;" value="input wire MR_n&lt;div&gt;input wire Cp&lt;/div&gt;&lt;div&gt;input wire CET&lt;/div&gt;&lt;div&gt;input wire CEP&lt;/div&gt;&lt;div&gt;input wire PE_n&lt;/div&gt;&lt;div&gt;input wire [3:0] D&lt;/div&gt;&lt;div&gt;output wire [3:0] Q&lt;/div&gt;&lt;div&gt;output wire TC&lt;br&gt;&lt;div&gt;---------------------------&lt;/div&gt;&lt;div&gt;&amp;nbsp;MR_n -&amp;gt; CLR_n&lt;/div&gt;&lt;/div&gt;&lt;div&gt;Cp -&amp;gt; CLK&lt;/div&gt;&lt;div&gt;CET -&amp;gt; CE&lt;/div&gt;&lt;div&gt;CEP -&amp;gt; CE&lt;/div&gt;&lt;div&gt;PE_n -&amp;gt; J_n&lt;/div&gt;&lt;div&gt;D[3:0] -&amp;gt; BUS[3:0]&lt;/div&gt;&lt;div&gt;Q[3:0] -&amp;gt; B[4:7]*245&lt;/div&gt;" vertex="1">
           <mxGeometry height="282.5" width="110" x="385" y="537.5" as="geometry" />
         </mxCell>
         <mxCell id="wPxmt9seW1u-MQS1kz2e-9" edge="1" parent="1" source="wPxmt9seW1u-MQS1kz2e-4" style="edgeStyle=elbowEdgeStyle;elbow=vertical;endArrow=classic;html=1;curved=0;rounded=0;endSize=8;startSize=8;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="wPxmt9seW1u-MQS1kz2e-7" value="">
