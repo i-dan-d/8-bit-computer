@@ -5,12 +5,12 @@ Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 
 Top level modules:
 	sn74ls02
 
-} {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls00.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls00.v
+} {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls00.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls00.v
 Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
--- Compiling module sn74ls00
+-- Compiling module tb_sn74ls00
 
 Top level modules:
-	sn74ls00
+	tb_sn74ls00
 
 } {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls00_basic.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls00_basic.v
 Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
@@ -19,4 +19,50 @@ Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 
 Top level modules:
 	tb_sn74ls00_basic
 
-} {} {}}
+} {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls00.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls00.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module sn74ls00
+
+Top level modules:
+	sn74ls00
+
+} {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls02.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls02.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module tb_sn74ls02
+
+Top level modules:
+	tb_sn74ls02
+
+} {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v {0 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module sn74ls76
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(14): (vlog-2110) Illegal reference to net "Q1".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(15): (vlog-2110) Illegal reference to net "Q_n1".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(16): (vlog-2110) Illegal reference to net "Q2".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(17): (vlog-2110) Illegal reference to net "Q_n2".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(19): (vlog-2110) Illegal reference to net "Q1".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(20): (vlog-2110) Illegal reference to net "Q_n1".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(21): (vlog-2110) Illegal reference to net "Q2".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(22): (vlog-2110) Illegal reference to net "Q_n2".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(24): (vlog-2110) Illegal reference to net "Q1".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(25): (vlog-2110) Illegal reference to net "Q_n1".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(26): (vlog-2110) Illegal reference to net "Q2".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(27): (vlog-2110) Illegal reference to net "Q_n2".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(32): (vlog-2110) Illegal reference to net "Q1".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(33): (vlog-2110) Illegal reference to net "Q_n1".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(34): (vlog-2110) Illegal reference to net "Q2".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(35): (vlog-2110) Illegal reference to net "Q_n2".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(37): (vlog-2110) Illegal reference to net "Q1".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(38): (vlog-2110) Illegal reference to net "Q_n1".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(39): (vlog-2110) Illegal reference to net "Q2".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(40): (vlog-2110) Illegal reference to net "Q_n2".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(42): (vlog-2110) Illegal reference to net "Q1".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(43): (vlog-2110) Illegal reference to net "Q_n1".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(44): (vlog-2110) Illegal reference to net "Q2".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(45): (vlog-2110) Illegal reference to net "Q_n2".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(47): (vlog-2110) Illegal reference to net "Q1".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(48): (vlog-2110) Illegal reference to net "Q_n1".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(49): (vlog-2110) Illegal reference to net "Q2".
+** Error: F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v(50): (vlog-2110) Illegal reference to net "Q_n2".
+
+} {4.0 32.0} {}}
