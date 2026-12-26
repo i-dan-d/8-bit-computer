@@ -102,23 +102,23 @@ R9
 R6
 R7
 vtb_sn74ls02
-!s110 1798195883
+!s110 1798271905
 !i10b 1
-!s100 D7UYLYMnNXFQYD5jYd1O@3
+!s100 GUUKkM`Mkncj5nK;gI^];3
 R1
-IfC@b61LmY5B3CPnXg1@P50
+I;CnU@<Kh[o=7dF[8GL0R;3
 R2
 R3
-w1798195879
+w1798271894
 8F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls02.v
 FF:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls02.v
-!i122 33
-L0 4 160
+!i122 38
+L0 4 195
 R4
 r1
 !s85 0
 31
-!s108 1798195883.000000
+!s108 1798271905.000000
 !s107 F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls02.v|
 !s90 -reportprogress|300|-work|work|-stats=none|F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls02.v|
 !i113 1

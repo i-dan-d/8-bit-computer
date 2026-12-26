@@ -4,6 +4,10 @@
 module tb_sn74ls02;
 	reg [3:0] a, b;
 	wire [3:0] y;
+
+	reg [3:0] inv_in;
+	wire [3:0] inv_y;
+	
 	// tham so
 	parameter TIMEOUT = 100000;
 	parameter VERBOSE = 0; //1 = in cac check ok
@@ -21,6 +25,12 @@ module tb_sn74ls02;
 		.a3(a[2]), .b3(b[2]), .y3(y[2]),
 		.a4(a[3]), .b4(b[3]), .y4(y[3])
 );
+	sn74ls02 inv_dut(
+		.a1(inv_in[0]), .b1(inv_in[0]), .y1(inv_y[0]),
+		.a2(inv_in[1]), .b2(inv_in[1]), .y2(inv_y[1]),
+		.a3(inv_in[2]), .b3(inv_in[2]), .y3(inv_y[2]),
+		.a4(inv_in[3]), .b4(inv_in[3]), .y4(inv_y[3])
+	);
 	function exp_nor;
 	input va, vb;
 	begin
@@ -96,6 +106,20 @@ module tb_sn74ls02;
 		end
 			
 	endtask
+	task check_inv;
+		input [8*8:1] id;
+		input integer exp_inv;
+		begin
+			checks = checks + 1;
+			if(exp_inv[3:0] !== inv_y) begin
+				errors = errors + 1;
+				$display("| FAIL | %0t | check: %d | error: %d | exp_inv: %b | act_inv: %b | t: %0t |",
+									id, checks, errors, exp_inv[3:0], inv_y, $time);
+			end else if(VERBOSE) $display("| OK | %0t | check: %d | t: %0t |",
+									id, checks, $time);
+		end
+		
+	endtask
 	task t_truth_table;
 		input [8*8:1] id;
 		integer g, c;
@@ -141,6 +165,17 @@ module tb_sn74ls02;
 			check_vec(id, 0);
 		end
 	endtask
+	task t_inv;
+		input [8*8:1] id;
+		integer g;
+		begin
+			for(g = 0; g < 16; g = g + 1) begin
+				inv_in = g[3:0];
+				#STEP;
+				check_inv(id, ~(inv_in[3:0]));
+			end
+		end
+	endtask
 	initial begin
 		checks = 0; errors = 0;
 		#STEP;
@@ -149,7 +184,7 @@ module tb_sn74ls02;
 		t_exhaustive("L02-011");
 		t_xz_propagation_and_masking("L00-020");
 		t_zero_delay("L02-030");
-
+		t_inv("L02-050");
 		$display("SN74LS02 testbench finished!(time: %t)", $time);
 		if(errors===0)$display("| PASS | checks: %d | errors: 0 | ", checks);
 		else $display("| PASS | checks: %d | errors: %d |", checks, errors);
