@@ -14,8 +14,8 @@ module tb_sn74ls02;
 	// tham so
 	parameter TIMEOUT = 100000;
 	parameter VERBOSE = 0; //1 = in cac check ok
-	parameter TPHL = 10; //tPLH typ 10 ns, max 15 ns 
-	parameter TPLH = 10; //tPHL typ 10 ns, max 15 ns 
+	parameter TPHL = 10; //tPHL typ 10 ns, max 15 ns 
+	parameter TPLH = 10; //tPLH typ 10 ns, max 15 ns 
 	// parameter TP = 0; //0 = typical | 1 = max
 	
 
@@ -36,7 +36,7 @@ module tb_sn74ls02;
 		.a3(inv_in[2]), .b3(inv_in[2]), .y3(inv_y[2]),
 		.a4(inv_in[3]), .b4(inv_in[3]), .y4(inv_y[3])
 	);
-	sn74ls02 #(.T_PHL(TPHL), .T_PLH(TPHL)) dut_t(
+	sn74ls02 #(.T_PHL(TPHL), .T_PLH(TPLH)) dut_t(
 		.a1(ta[0]), .b1(tb[0]), .y1(ty[0]),
 		.a2(ta[1]), .b2(tb[1]), .y2(ty[1]),
 		.a3(ta[2]), .b3(tb[2]), .y3(ty[2]),
@@ -52,14 +52,14 @@ module tb_sn74ls02;
 	endfunction
 	task check_bit;
 		input [8*8:1] id;
-		input gate;
+		input integer g;
 		input exp_v, act_v;
 		begin
 			checks = checks + 1;
 			if(exp_v !== act_v) begin	
 				errors = errors + 1;
-				$display("| FAIL | id: %0s | check: %d | error: %d | gate: %d | exp: %b | act: %b | %t |",
-									id, checks, errors, gate, exp_v, act_v, $time);
+				$display("| FAIL | id: %0s | check: %d | error: %d | a: %b | b: %b | gate: %d | exp: %b | act: %b | %t |",
+									id, checks, errors, a[g-1], b[g-1] , g, exp_v, act_v, $time);
 			end else if(VERBOSE)$display("| OK | id: %0s | check: %d | %t |",
 									id, checks, $time);
 		end
@@ -76,8 +76,8 @@ module tb_sn74ls02;
 				if(y[g] !== exp_nor(a[g], b[g])) begin
 					errors = errors + 1;
 					flag_bad = 1;
-					$display("| FAIL | id: %0s | check: %d | error: %d | exp: %b | act: %b | %t |",
-										id, checks, errors, exp_nor(a[g], b[g]), y[g], $time);
+					$display("| FAIL | id: %0s | check: %d | error: %d | a: %b | b: %b | exp: %b | act: %b | %t |",
+										id, checks, errors, a[g], b[g], exp_nor(a[g], b[g]), y[g], $time);
 				end else if(VERBOSE) $display("| OK | id: %0s | check: %d | %t |",
 										id, checks, $time);
 			end
@@ -91,8 +91,8 @@ module tb_sn74ls02;
 			checks = checks + 1;
 			if(y[g] !== exp_nor(a[g], b[g])) begin
 				errors = errors + 1;
-				$display("| FAIL | id: %0s | check: %d | error: %d | exp: %b | act: %b | %t |",
-									id, checks, errors, exp_nor(a[g], b[g]), y[g], $time);
+				$display("| FAIL | id: %0s | check: %d | error: %d | a: %b | b: %b | exp: %b | act: %b | %t |",
+									id, checks, errors,a[g], b[g], exp_nor(a[g], b[g]), y[g], $time);
 			end else if(VERBOSE) $display("| OK | id: %0s | check: %d | %t |",
 									id, checks, $time);
 		end
@@ -124,9 +124,9 @@ module tb_sn74ls02;
 			checks = checks + 1;
 			if(exp_inv[3:0] !== inv_y) begin
 				errors = errors + 1;
-				$display("| FAIL | %0t | check: %d | error: %d | exp_inv: %b | act_inv: %b | t: %0t |",
+				$display("| FAIL | %0s | check: %d | error: %d | exp_inv: %b | act_inv: %b | t: %0t |",
 									id, checks, errors, exp_inv[3:0], inv_y, $time);
-			end else if(VERBOSE) $display("| OK | %0t | check: %d | t: %0t |",
+			end else if(VERBOSE) $display("| OK | %0s | check: %d | t: %0t |",
 									id, checks, $time);
 		end
 		
@@ -185,6 +185,8 @@ module tb_sn74ls02;
 				#STEP;
 				check_inv(id, ~(inv_in[3:0]));
 			end
+			inv_in = 4'bx; #STEP;
+			check_inv(id, ~(inv_in[3:0]));
 		end
 	endtask
 	task t_PHL;
@@ -199,7 +201,7 @@ module tb_sn74ls02;
 				check_bit(id, g+1, 1'b1, ty[g]);
 				#(TPHL-EPS);
 				check_bit(id, g+1, 1'b1, ty[g]);
-				#(TPHL-EPS);
+				#(2*EPS);
 				check_bit(id, g+1, 1'b0, ty[g]);
 			end
 		end
@@ -216,10 +218,35 @@ module tb_sn74ls02;
 				check_bit(id, g+1, 1'b0, ty[g]);
 				#(TPLH-EPS);
 				check_bit(id, g+1, 1'b0, ty[g]);
-				#(TPLH-EPS);
+				#(2*EPS);
 				check_bit(id, g+1, 1'b1, ty[g]);
 			end
 		end
+	endtask
+	task t_narrow_pulse;
+		input [8*8:1] id;
+		integer g;
+		begin
+			for(g = 0; g < 4; g = g + 1) begin
+				ta = 4'b0000; tb = 4'b0000; 
+				#(SETTLE);
+				ta[g] = 1'b1;
+				#(TPHL/2);
+				ta[g] = 1'b0;
+				#(2*(TPHL+TPLH));
+				check_bit(id, g+1, 1'b1, ty[g]);
+			end
+			for(g = 0; g < 4; g = g + 1) begin
+				ta = 4'b1111; tb = 4'b0000; 
+				#(SETTLE);
+				ta[g] = 1'b0;
+				#(TPLH/2);
+				ta[g] = 1'b1;
+				#(2*(TPLH+TPHL));
+				check_bit(id, g+1, 1'b0, ty[g]);
+			end
+		end
+
 	endtask
 
 	initial begin
@@ -228,16 +255,16 @@ module tb_sn74ls02;
 
 		t_truth_table("L02-010");
 		t_exhaustive("L02-011");
-		t_xz_propagation_and_masking("L00-020");
+		t_xz_propagation_and_masking("L02-020");
 		t_zero_delay("L02-030");
 		t_inv("L02-050");
 
+		t_PLH("L02-040");
 		t_PHL("L02-041");
-		t_PLH("L02-042");
-
+		t_narrow_pulse("L02-042");
 		$display("SN74LS02 testbench finished!(time: %tps)", $time);
 		if(errors===0)$display("| PASS | checks: %d | errors: 0 | ", checks);
-		else $display("| PASS | checks: %d | errors: %d |", checks, errors);
+		else $display("| FAIL | checks: %d | errors: %d |", checks, errors);
 		$finish;
 	end
 	initial begin	
