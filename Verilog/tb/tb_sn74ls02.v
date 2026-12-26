@@ -7,12 +7,17 @@ module tb_sn74ls02;
 
 	reg [3:0] inv_in;
 	wire [3:0] inv_y;
+
+	reg [3:0] ta, tb;
+	wire [3:0] ty;
 	
 	// tham so
 	parameter TIMEOUT = 100000;
 	parameter VERBOSE = 0; //1 = in cac check ok
 	parameter TPHL = 10; //tPLH typ 10 ns, max 15 ns 
 	parameter TPLH = 10; //tPHL typ 10 ns, max 15 ns 
+	// parameter TP = 0; //0 = typical | 1 = max
+	
 
 	localparam STEP   = 1;                     // ns, cho truoc khi kiem tra (zero-delay)
     localparam real EPS = 0.1;                 // ns, do lech quanh moc thoi gian
@@ -25,11 +30,17 @@ module tb_sn74ls02;
 		.a3(a[2]), .b3(b[2]), .y3(y[2]),
 		.a4(a[3]), .b4(b[3]), .y4(y[3])
 );
-	sn74ls02 inv_dut(
+	sn74ls02 dut_inv(
 		.a1(inv_in[0]), .b1(inv_in[0]), .y1(inv_y[0]),
 		.a2(inv_in[1]), .b2(inv_in[1]), .y2(inv_y[1]),
 		.a3(inv_in[2]), .b3(inv_in[2]), .y3(inv_y[2]),
 		.a4(inv_in[3]), .b4(inv_in[3]), .y4(inv_y[3])
+	);
+	sn74ls02 #(.T_PHL(TPHL), .T_PLH(TPHL)) dut_t(
+		.a1(ta[0]), .b1(tb[0]), .y1(ty[0]),
+		.a2(ta[1]), .b2(tb[1]), .y2(ty[1]),
+		.a3(ta[2]), .b3(tb[2]), .y3(ty[2]),
+		.a4(ta[3]), .b4(tb[3]), .y4(ty[3])
 	);
 	function exp_nor;
 	input va, vb;
@@ -176,6 +187,41 @@ module tb_sn74ls02;
 			end
 		end
 	endtask
+	task t_PHL;
+		input [8*8:1] id;
+		integer g;
+		
+		begin
+			for (g = 0; g < 4; g = g + 1) begin
+				ta = 4'b0000; tb = 4'b0000; 
+				#(SETTLE);
+				ta[g] = 1'b1;
+				check_bit(id, g+1, 1'b1, ty[g]);
+				#(TPHL-EPS);
+				check_bit(id, g+1, 1'b1, ty[g]);
+				#(TPHL-EPS);
+				check_bit(id, g+1, 1'b0, ty[g]);
+			end
+		end
+	endtask
+	task t_PLH;
+		input [8*8:1] id;
+		integer g;
+		
+		begin
+			for (g = 0; g < 4; g = g + 1) begin
+				ta = 4'b1111; tb = 4'b0000; 
+				#(SETTLE);
+				ta[g] = 1'b0;
+				check_bit(id, g+1, 1'b0, ty[g]);
+				#(TPLH-EPS);
+				check_bit(id, g+1, 1'b0, ty[g]);
+				#(TPLH-EPS);
+				check_bit(id, g+1, 1'b1, ty[g]);
+			end
+		end
+	endtask
+
 	initial begin
 		checks = 0; errors = 0;
 		#STEP;
@@ -185,7 +231,11 @@ module tb_sn74ls02;
 		t_xz_propagation_and_masking("L00-020");
 		t_zero_delay("L02-030");
 		t_inv("L02-050");
-		$display("SN74LS02 testbench finished!(time: %t)", $time);
+
+		t_PHL("L02-041");
+		t_PLH("L02-042");
+
+		$display("SN74LS02 testbench finished!(time: %tps)", $time);
 		if(errors===0)$display("| PASS | checks: %d | errors: 0 | ", checks);
 		else $display("| PASS | checks: %d | errors: %d |", checks, errors);
 		$finish;
