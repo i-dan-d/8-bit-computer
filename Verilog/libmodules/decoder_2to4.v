@@ -14,6 +14,6 @@ module decoder_2to4 #(
         if(!(e_n)) o_int = ~(4'b0001 << {b, a});
         else o_int = 4'b1111;
     end
-    assign #(.T_PLH(T_PLH), .T_PHL(T_PHL)) {o4, o3, o2, o1} = o_int;
+    assign #(T_PLH, T_PHL) {o4, o3, o2, o1} = o_int;
 endmodule
 `default_nettype wire 
