@@ -11,9 +11,9 @@ module sn74ls157 #(
 );
     reg [3:0] z_int;
     always @(*) begin
-        if(e_n) z_int = 4'b0000;
-        else if(!e_n) z_int = (!s) ? {a4, a3, a2, a1} : {b4, b3, b2, b1};
-        else z_int = 4'bxxxx;
+        if(e_n) z_int <= 4'b0000;
+        else if(!e_n) z_int <= (!s) ? {a4, a3, a2, a1} : {b4, b3, b2, b1};
+        else z_int <= 4'bxxxx;
     end
     assign #(T_PLH, T_PHL) {zd, zc, zb, za} = z_int;
 

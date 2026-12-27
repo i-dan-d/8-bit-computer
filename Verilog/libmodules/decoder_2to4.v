@@ -11,8 +11,8 @@ module decoder_2to4 #(
 );
     reg [3:0] o_int;
     always @(*) begin
-        if(!(e_n)) o_int = ~(4'b0001 << {b, a});
-        else o_int = 4'b1111;
+        if(!(e_n)) o_int <= ~(4'b0001 << {b, a});
+        else o_int <= 4'b1111;
     end
     assign #(T_PLH, T_PHL) {o4, o3, o2, o1} = o_int;
 endmodule

@@ -5,20 +5,6 @@ Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 
 Top level modules:
 	sn74ls02
 
-} {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/decoder_2to4.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/decoder_2to4.v
-Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
--- Compiling module decoder_2to4
-
-Top level modules:
-	decoder_2to4
-
-} {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls138.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls138.v
-Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
--- Compiling module sn74ls138
-
-Top level modules:
-	sn74ls138
-
 } {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls00_basic.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls00_basic.v
 Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
 -- Compiling module tb_sn74ls00_basic
