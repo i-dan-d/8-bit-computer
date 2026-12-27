@@ -3,11 +3,11 @@
 module sn74ls157 #(
     parameter T_PLH = 0, T_PHL = 0
 ) (
-    input wire e_n,
-    input wire s, // 0 = a, 1 = b
-    input wire a1, a2, a3, a4,
-    input wire b1, b2, b3, b4,
-    output wire za, zb, zc, zd
+    input wire e_n,                 //PIN 15
+    input wire s, // 0 = a, 1 = b   //PIN 1
+    input wire a1, a2, a3, a4,      //PIN 2, 5, 11, 14
+    input wire b1, b2, b3, b4,      //PIN 3, 6, 10, 13
+    output wire za, zb, zc, zd      //PIN 4, 7, 9, 12
 );
     reg [3:0] z_int;
     always @(*) begin
