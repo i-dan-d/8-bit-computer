@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="OverView" id="YYJ0EKpNHwXc9S9H-xM3">
-    <mxGraphModel dx="1043" dy="489" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1502" dy="704" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -58,7 +58,7 @@
         <mxCell id="LPYWG0LasjmyAKGET62c-18" parent="1" style="whiteSpace=wrap;html=1;fontSize=11;align=left;fontFamily=Times New Roman;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;div&gt;&lt;div&gt;input wire [2:0] A&lt;/div&gt;&lt;/div&gt;&lt;div&gt;input wire [1:0] E_n&lt;/div&gt;&lt;div&gt;input wire E&lt;/div&gt;&lt;div&gt;output wire [7:0] O_n&lt;/div&gt;" vertex="1">
           <mxGeometry height="90" width="110" x="180" y="493" as="geometry" />
         </mxCell>
-        <mxCell id="LPYWG0LasjmyAKGET62c-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;KM28C64A&lt;/b&gt;" vertex="1">
+        <mxCell id="LPYWG0LasjmyAKGET62c-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;AT28C64A&lt;/b&gt;" vertex="1">
           <mxGeometry height="40" width="110" x="325" y="453" as="geometry" />
         </mxCell>
         <mxCell id="LPYWG0LasjmyAKGET62c-20" parent="1" style="whiteSpace=wrap;html=1;fontSize=11;align=left;fontFamily=Times New Roman;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;div&gt;inout wire [7:0] I/O&lt;/div&gt;&lt;div&gt;input wire [12:0] A&lt;/div&gt;&lt;div&gt;input wire WE_n&lt;/div&gt;&lt;div&gt;input wire OE_n&lt;/div&gt;&lt;div&gt;input wire Ce_n&lt;/div&gt;" vertex="1">
