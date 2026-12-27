@@ -25,3 +25,4 @@ module sn74ls273 #(
 
     assign #(T_PLH, t_fall_sel) {q8, q7, q6, q5, q4, q3, q2, q1} = q_int;
 endmodule
+`default_nettype wire
