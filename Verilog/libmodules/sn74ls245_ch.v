@@ -4,8 +4,8 @@
 // ---- Mot kenh (1 bit) ------------------------------------------------------
 module sn74ls245_ch #(
     parameter T_PLH = 0, T_PHL = 0,
-    parameter T_PZL = 0, T_PZH = 0,
-    parameter T_PLZ = 0, T_PHZ = 0
+    parameter T_PLZ = 0, T_PZH = 0,
+    parameter T_PHZ = 0, T_PZL = 0
 ) (
     inout wire a,
     inout wire b,

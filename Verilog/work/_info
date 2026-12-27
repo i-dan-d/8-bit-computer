@@ -263,48 +263,71 @@ R5
 R6
 R7
 vsn74ls245
-R0
+!s110 1798363583
 !i10b 1
-!s100 N<b8W==z:VjhRTS5zN==g2
+!s100 =K=Cb7I0l45^T79Lo1gVF2
 R1
-I3QihlM14T]<_ROJzn8b1_3
+Ij8>kBe@AN`HTg]6=K[o6A2
 R2
 R3
-w1798363166
+w1798363463
 8F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls245.v
 FF:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls245.v
-!i122 123
+!i122 125
 L0 4 19
 R4
 r1
 !s85 0
 31
-R5
+!s108 1798363583.000000
 !s107 F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls245.v|
 !s90 -reportprogress|300|-work|work|-stats=none|F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls245.v|
 !i113 1
 R6
 R7
 vsn74ls245_ch
-!s110 1798363254
+!s110 1798363586
 !i10b 1
-!s100 C]DgY0?WOaGc@W_W[Y98j0
+!s100 YA^<=DI:82e0[<gQlSL=@3
 R1
-I4M=b`K2DzjSZ9S3A^?KP_3
+I;i]9mIcTI3ag3CmEnFe631
 R2
 R3
-w1798363248
+w1798363471
 8F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls245_ch.v
 FF:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls245_ch.v
-!i122 124
+!i122 126
 L0 5 24
 R4
 r1
 !s85 0
 31
-!s108 1798363254.000000
+!s108 1798363585.000000
 !s107 F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls245_ch.v|
 !s90 -reportprogress|300|-work|work|-stats=none|F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls245_ch.v|
+!i113 1
+R6
+R7
+vsn74ls273
+!s110 1798364757
+!i10b 1
+!s100 bdOVmC;nMZen>^30bHnW^3
+R1
+ITHUZbQL6[n<Pk<l0ZTYh`0
+R2
+R3
+w1798364747
+8F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls273.v
+FF:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls273.v
+!i122 127
+L0 5 23
+R4
+r1
+!s85 0
+31
+!s108 1798364756.000000
+!s107 F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls273.v|
+!s90 -reportprogress|300|-work|work|-stats=none|F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls273.v|
 !i113 1
 R6
 R7
