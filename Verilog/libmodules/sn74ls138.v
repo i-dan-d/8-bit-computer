@@ -22,9 +22,7 @@ module sn74ls138 #(
             o_n_int = 8'b1111_1111;
         end
     end
-
     assign #(T_PLH, T_PHL) {o_n8, o_n7, o_n6, o_n5, o_n4, o_n3, o_n2, o_n1} = o_n_int;
-
 endmodule
 
 `default_nettype wire

@@ -1,44 +1,16 @@
-F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls86.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls86.v
-Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
--- Compiling module sn74ls86
-
-Top level modules:
-	sn74ls86
-
-} {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls02.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls02.v
+F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls02.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls02.v
 Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
 -- Compiling module sn74ls02
 
 Top level modules:
 	sn74ls02
 
-} {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls00.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls00.v
+} {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls138.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls138.v
 Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
--- Compiling module tb_sn74ls00
+-- Compiling module sn74ls138
 
 Top level modules:
-	tb_sn74ls00
-
-} {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls04.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls04.v
-Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
--- Compiling module sn74ls04
-
-Top level modules:
-	sn74ls04
-
-} {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls08.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls08.v
-Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
--- Compiling module sn74ls08
-
-Top level modules:
-	sn74ls08
-
-} {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls00.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls00.v
-Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
--- Compiling module sn74ls00
-
-Top level modules:
-	sn74ls00
+	sn74ls138
 
 } {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls00_basic.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls00_basic.v
 Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
@@ -47,12 +19,12 @@ Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 
 Top level modules:
 	tb_sn74ls00_basic
 
-} {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/jk_ff.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/jk_ff.v
+} {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls04.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls04.v
 Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
--- Compiling module jk_ff
+-- Compiling module sn74ls04
 
 Top level modules:
-	jk_ff
+	sn74ls04
 
 } {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls76.v
 Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
@@ -61,11 +33,46 @@ Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 
 Top level modules:
 	sn74ls76
 
+} {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/jk_ff.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/jk_ff.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module jk_ff
+
+Top level modules:
+	jk_ff
+
+} {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls08.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls08.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module sn74ls08
+
+Top level modules:
+	sn74ls08
+
+} {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls00.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls00.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module tb_sn74ls00
+
+Top level modules:
+	tb_sn74ls00
+
 } {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls02.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/tb/tb_sn74ls02.v
 Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
 -- Compiling module tb_sn74ls02
 
 Top level modules:
 	tb_sn74ls02
+
+} {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls86.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls86.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module sn74ls86
+
+Top level modules:
+	sn74ls86
+
+} {} {}} F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls00.v {1 {vlog -work work -stats=none F:/Circuit_Design/KICAD/8bit_computer/Verilog/libmodules/sn74ls00.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module sn74ls00
+
+Top level modules:
+	sn74ls00
 
 } {} {}}
