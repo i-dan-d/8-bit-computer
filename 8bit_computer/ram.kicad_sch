@@ -2389,26 +2389,26 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -10.16 20.955 0)
+			(property "Reference" "U35"
+				(at 2.1433 25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left bottom)
+					(justify left)
 				)
 			)
 			(property "Value" "CY62256-70PC"
-				(at 2.54 20.955 0)
+				(at 2.1433 22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left bottom)
+					(justify left)
 				)
 			)
 			(property "Footprint" "Package_DIP:DIP-28_W15.24mm"
@@ -2519,9 +2519,9 @@
 			)
 			(symbol "CY62256-70PC_1_1"
 				(pin input line
-					(at -12.7 -17.78 0)
+					(at -12.7 5.08 0)
 					(length 2.54)
-					(name "A14"
+					(name "A5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2537,9 +2537,9 @@
 					)
 				)
 				(pin input line
-					(at -12.7 -12.7 0)
+					(at -12.7 2.54 0)
 					(length 2.54)
-					(name "A12"
+					(name "A6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2573,9 +2573,9 @@
 					)
 				)
 				(pin input line
-					(at -12.7 2.54 0)
+					(at -12.7 -2.54 0)
 					(length 2.54)
-					(name "A6"
+					(name "A8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2591,9 +2591,9 @@
 					)
 				)
 				(pin input line
-					(at -12.7 5.08 0)
+					(at -12.7 -5.08 0)
 					(length 2.54)
-					(name "A5"
+					(name "A9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2609,9 +2609,9 @@
 					)
 				)
 				(pin input line
-					(at -12.7 7.62 0)
+					(at -12.7 -7.62 0)
 					(length 2.54)
-					(name "A4"
+					(name "A10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2627,9 +2627,9 @@
 					)
 				)
 				(pin input line
-					(at -12.7 10.16 0)
+					(at -12.7 -10.16 0)
 					(length 2.54)
-					(name "A3"
+					(name "A11"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2645,9 +2645,9 @@
 					)
 				)
 				(pin input line
-					(at -12.7 12.7 0)
+					(at -12.7 -12.7 0)
 					(length 2.54)
-					(name "A2"
+					(name "A12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2663,9 +2663,9 @@
 					)
 				)
 				(pin input line
-					(at -12.7 15.24 0)
+					(at -12.7 -15.24 0)
 					(length 2.54)
-					(name "A1"
+					(name "A13"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2681,9 +2681,9 @@
 					)
 				)
 				(pin input line
-					(at -12.7 17.78 0)
+					(at -12.7 -17.78 0)
 					(length 2.54)
-					(name "A0"
+					(name "A14"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2861,9 +2861,9 @@
 					)
 				)
 				(pin input line
-					(at -12.7 -7.62 0)
+					(at -12.7 17.78 0)
 					(length 2.54)
-					(name "A10"
+					(name "A0"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2897,9 +2897,9 @@
 					)
 				)
 				(pin input line
-					(at -12.7 -10.16 0)
+					(at -12.7 15.24 0)
 					(length 2.54)
-					(name "A11"
+					(name "A1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2915,9 +2915,9 @@
 					)
 				)
 				(pin input line
-					(at -12.7 -5.08 0)
+					(at -12.7 12.7 0)
 					(length 2.54)
-					(name "A9"
+					(name "A2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2933,9 +2933,9 @@
 					)
 				)
 				(pin input line
-					(at -12.7 -2.54 0)
+					(at -12.7 10.16 0)
 					(length 2.54)
-					(name "A8"
+					(name "A3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2951,9 +2951,9 @@
 					)
 				)
 				(pin input line
-					(at -12.7 -15.24 0)
+					(at -12.7 7.62 0)
 					(length 2.54)
-					(name "A13"
+					(name "A4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5656,7 +5656,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 81.28) (xy 83.82 81.28)
+			(xy 68.58 81.28) (xy 69.85 81.28)
 		)
 		(stroke
 			(width 0)
