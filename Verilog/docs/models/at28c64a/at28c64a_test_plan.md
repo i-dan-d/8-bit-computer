@@ -1,6 +1,6 @@
 # Test plan: `at28c64-15` (EEPROM 8K × 8, bus hai chiều 8 bit)
 
-**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** chưa chạy
+**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** đã chạy — ModelSim PASS (typical/max)
 
 ## Thông tin chung
 
@@ -51,25 +51,29 @@
 
 ## Tiêu chí đóng
 
-- [ ] Biên dịch sạch, không cảnh báo.
-- [ ] Mọi test pass, `0 errors`, dòng cuối `PASS`.
+- [x] Biên dịch sạch, không cảnh báo.
+- [x] Mọi test pass, `0 errors`, dòng cuối `PASS`.
+- [x] Pin map đã đối chiếu giữa test plan, chú thích pin RTL và mapping port/bus trong testbench.
 - [ ] Pin map (PDIP-28), điều kiện đo và bộ timing (`-15`) đã đối chiếu với PDF của Atmel (`0001G`).
-- [ ] Log lưu lại, mã commit ghi vào bảng kết quả.
+- [x] Log lưu lại, mã commit ghi vào bảng kết quả.
 
 ## Kết quả
 
 | Mã test | Trạng thái | Ngày | Đường dẫn log | Mã commit |
 | :--- | :--- | :--- | :--- | :--- |
-| M28C64-010 | chưa chạy | | | |
-| M28C64-011 | chưa chạy | | | |
-| M28C64-012 | chưa chạy | | | |
-| M28C64-020 | chưa chạy | | | |
-| M28C64-030 | chưa chạy | | | |
-| M28C64-040 | chưa chạy | | | |
-| M28C64-041 | chưa chạy | | | |
-| M28C64-050 | chưa chạy | | | |
+| M28C64-010 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_at28c64_15_typ.log`; `sim\logs\tb_at28c64_15_max.log` | 5724675cce5c49446c434c41bb4806464c974bfd |
+| M28C64-011 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_at28c64_15_typ.log`; `sim\logs\tb_at28c64_15_max.log` | 5724675cce5c49446c434c41bb4806464c974bfd |
+| M28C64-012 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_at28c64_15_typ.log`; `sim\logs\tb_at28c64_15_max.log` | 5724675cce5c49446c434c41bb4806464c974bfd |
+| M28C64-020 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_at28c64_15_typ.log`; `sim\logs\tb_at28c64_15_max.log` | 5724675cce5c49446c434c41bb4806464c974bfd |
+| M28C64-030 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_at28c64_15_typ.log`; `sim\logs\tb_at28c64_15_max.log` | 5724675cce5c49446c434c41bb4806464c974bfd |
+| M28C64-040 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_at28c64_15_typ.log`; `sim\logs\tb_at28c64_15_max.log` | 5724675cce5c49446c434c41bb4806464c974bfd |
+| M28C64-041 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_at28c64_15_typ.log`; `sim\logs\tb_at28c64_15_max.log` | 5724675cce5c49446c434c41bb4806464c974bfd |
+| M28C64-050 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_at28c64_15_typ.log`; `sim\logs\tb_at28c64_15_max.log` | 5724675cce5c49446c434c41bb4806464c974bfd |
 
 ## Ghi chú
 
 - Do bus `q1..q8` là kiểu `inout`, trong testbench luôn thả nổi driver ngoài về `8'bzzzz_zzzz` **trước** khi bật `oe_n = 0` để tránh tranh chấp bus giả.
 - Trên vỏ PDIP-28 của `AT28C64`, thứ tự các đường địa chỉ cao (`a9..a13`) không nằm liền kề nhau — cần đối chiếu kỹ `M28C64-050` khi đưa vào mạch giải mã lệnh/microcode của máy tính 8-bit.
+- Pin map đã được đối chiếu PASS giữa plan, chú thích chân RTL và mapping port/bus trong testbench: `nc=1`, `a13=2`, `a8=3`, `a7=4`, `a6=5`, `a5=6`, `a4=7`, `a3=8`, `a2=9`, `a1=10`, `q1..q3=11..13`, `GND=14`, `q4..q8=15..19`, `ce_n=20`, `a11=21`, `oe_n=22`, `a12=23`, `a10=24`, `a9=25`, `NC=26`, `we_n=27`, `VCC=28`. Việc xác minh độc lập theo PDF Atmel vẫn chưa thực hiện.
+- ModelSim Intel FPGA Edition 2020.1: typical và maximum đều `45 checks`, `0 errors`; mọi test ID PASS. Vì bảng timing của plan chỉ nêu giới hạn max (ngoại trừ min/max cho `T_OE`/`T_DF`), cả hai lần chạy timing DUT đều dùng các giới hạn max `T_ACC=150 ns`, `T_CE=150 ns`, `T_OE=70 ns`, `T_DF=50 ns`, `T_OH=0 ns`. Log: `sim\logs\tb_at28c64_15_typ.log` và `sim\logs\tb_at28c64_15_max.log`.
+- `T_OH` min `0 ns` được kiểm tra bằng việc dữ liệu cũ còn quan sát được tại `1 ps` sau đổi địa chỉ; RTL hiện không dùng tham số `T_OH` trong một đường delay riêng.
