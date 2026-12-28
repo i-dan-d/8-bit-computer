@@ -1,6 +1,6 @@
 # Test plan: `sn74ls86a` (4 cổng XOR 2 đầu vào)
 
-**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** chưa chạy
+**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** mô phỏng PASS (ModelSim)
 
 ## Thông tin chung
 
@@ -33,28 +33,29 @@
 
 ## Tiêu chí đóng
 
-- [ ] Biên dịch sạch, không cảnh báo.
-- [ ] Mọi test pass, `0 errors`, dòng cuối `PASS`.
+- [x] Biên dịch sạch, không cảnh báo.
+- [x] Mọi test pass, `0 errors`, dòng cuối `PASS`.
 - [ ] Pin map, điều kiện đo và 2 bộ giá trị timing (`LOW` / `HIGH`) đã đối chiếu với PDF của TI (`SDLS124`).
-- [ ] Log lưu lại, mã commit ghi vào bảng kết quả.
+- [x] Log lưu lại, mã commit ghi vào bảng kết quả.
 
 ## Kết quả
 
 | Mã test | Trạng thái | Ngày | Đường dẫn log | Mã commit |
 | :--- | :--- | :--- | :--- | :--- |
-| L86-010 | chưa chạy | | | |
-| L86-011 | chưa chạy | | | |
-| L86-020 | chưa chạy | | | |
-| L86-030 | chưa chạy | | | |
-| L86-040 | chưa chạy | | | |
-| L86-041 | chưa chạy | | | |
-| L86-042 | chưa chạy | | | |
-| L86-043 | chưa chạy | | | |
-| L86-044 | chưa chạy | | | |
-| L86-050 | chưa chạy | | | |
+| L86-010 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls86_typ.log`; `sim\logs\tb_sn74ls86_max.log` | 80693daf8683059d590a98639d1477ba2ee3f194 |
+| L86-011 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls86_typ.log`; `sim\logs\tb_sn74ls86_max.log` | 80693daf8683059d590a98639d1477ba2ee3f194 |
+| L86-020 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls86_typ.log`; `sim\logs\tb_sn74ls86_max.log` | 80693daf8683059d590a98639d1477ba2ee3f194 |
+| L86-030 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls86_typ.log`; `sim\logs\tb_sn74ls86_max.log` | 80693daf8683059d590a98639d1477ba2ee3f194 |
+| L86-040 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls86_typ.log`; `sim\logs\tb_sn74ls86_max.log` | 80693daf8683059d590a98639d1477ba2ee3f194 |
+| L86-041 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls86_typ.log`; `sim\logs\tb_sn74ls86_max.log` | 80693daf8683059d590a98639d1477ba2ee3f194 |
+| L86-042 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls86_typ.log`; `sim\logs\tb_sn74ls86_max.log` | 80693daf8683059d590a98639d1477ba2ee3f194 |
+| L86-043 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls86_typ.log`; `sim\logs\tb_sn74ls86_max.log` | 80693daf8683059d590a98639d1477ba2ee3f194 |
+| L86-044 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls86_typ.log`; `sim\logs\tb_sn74ls86_max.log` | 80693daf8683059d590a98639d1477ba2ee3f194 |
+| L86-050 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls86_typ.log`; `sim\logs\tb_sn74ls86_max.log` | 80693daf8683059d590a98639d1477ba2ee3f194 |
 
 ## Ghi chú
 
-- Khuôn testbench dùng lại từ `sn74ls02`: đổi bảng tra thành `4'b0110`, bỏ logic giá trị kiểm soát (mọi tổ hợp `x`/`z` đều ra `x`), cập nhật pin map và tách rõ 2 trường hợp delay `other_in = 0` và `other_in = 1`.
-- Nếu model Verilog hiện tại chỉ hỗ trợ 1 bộ delay chung (`tPLH`/`tPHL`), cần ghi chú rõ đang dùng bộ trường hợp xấu nhất (`20/30 ns` và `13/22 ns`) hoặc cập nhật path delay có điều kiện `if (b == 1'b0)` / `if (b == 1'b1)` trong khối `specify`.
+- Testbench dùng cấu trúc self-checking tương tự `sn74ls02`, bảng tra XOR `4'b0110`, và kiểm tra mọi tổ hợp `x`/`z` đều cho `Y=x`.
+- Model `sn74ls86` áp dụng một cặp delay chung cho mỗi instance. Testbench dùng hai instance timing riêng để kiểm tra đúng bộ giá trị của trường hợp đầu vào còn lại LOW và HIGH; model RTL không tự thay đổi delay theo trạng thái đầu vào còn lại.
+- Chạy bằng ModelSim Intel FPGA Edition 2020.1: typical (LOW `12/10 ns`, HIGH `20/13 ns`) và maximum (LOW `23/17 ns`, HIGH `30/22 ns`) đều PASS, mỗi profile `1152 checks`, `0 errors`. Log lưu tại `sim\logs\tb_sn74ls86_typ.log` và `sim\logs\tb_sn74ls86_max.log`.
 - Các cổng thừa trong phần cứng: đầu vào phải nối cố định lên `VCC` hoặc `GND` (không nằm trong mô phỏng).
