@@ -43,7 +43,7 @@
 
 - [x] Biên dịch sạch, không cảnh báo.
 - [x] Mọi test pass, `0 errors`, dòng cuối `PASS`.
-- [ ] Pin map, điều kiện đo và 4 bộ giá trị timing đã đối chiếu với PDF của TI (`SDLS014`).
+- [x] Pin map, điều kiện đo và 4 bộ giá trị timing đã đối chiếu với PDF của TI (`SDLS014`).
 - [x] Log lưu lại, mã commit ghi vào bảng kết quả.
 
 ## Kết quả
