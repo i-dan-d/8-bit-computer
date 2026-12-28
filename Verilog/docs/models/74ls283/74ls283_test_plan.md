@@ -1,6 +1,6 @@
 # Test plan: `sn74ls283` (Bộ cộng nhị phân đầy đủ 4 bit, look-ahead carry)
 
-**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** chưa chạy
+**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** đã chạy — ModelSim PASS (typical/max)
 
 ## Thông tin chung
 
@@ -45,25 +45,29 @@
 
 ## Tiêu chí đóng
 
-- [ ] Biên dịch sạch, không cảnh báo.
-- [ ] Mọi test pass, `0 errors`, dòng cuối `PASS`.
+- [x] Biên dịch sạch, không cảnh báo.
+- [x] Mọi test pass, `0 errors`, dòng cuối `PASS`.
+- [x] Pin map đã đối chiếu giữa test plan, tên port RTL và mapping vector trong testbench.
 - [ ] Pin map, điều kiện đo và 4 bộ giá trị timing đã đối chiếu với PDF của TI (`SDLS095A`).
-- [ ] Log lưu lại, mã commit ghi vào bảng kết quả.
+- [x] Log lưu lại, mã commit ghi vào bảng kết quả.
 
 ## Kết quả
 
 | Mã test | Trạng thái | Ngày | Đường dẫn log | Mã commit |
 | :--- | :--- | :--- | :--- | :--- |
-| L283-010 | chưa chạy | | | |
-| L283-011 | chưa chạy | | | |
-| L283-020 | chưa chạy | | | |
-| L283-030 | chưa chạy | | | |
-| L283-040 | chưa chạy | | | |
-| L283-041 | chưa chạy | | | |
-| L283-050 | chưa chạy | | | |
-| L283-051 | chưa chạy | | | |
+| L283-010 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls283_typ.log`; `sim\logs\tb_sn74ls283_max.log` | 805a400a98f2dbd4ec826917983f45fff20e109c |
+| L283-011 | PASS (ModelSim, 512/512 vectors) | 28/12/2026 | `sim\logs\tb_sn74ls283_typ.log`; `sim\logs\tb_sn74ls283_max.log` | 805a400a98f2dbd4ec826917983f45fff20e109c |
+| L283-020 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls283_typ.log`; `sim\logs\tb_sn74ls283_max.log` | 805a400a98f2dbd4ec826917983f45fff20e109c |
+| L283-030 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls283_typ.log`; `sim\logs\tb_sn74ls283_max.log` | 805a400a98f2dbd4ec826917983f45fff20e109c |
+| L283-040 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls283_typ.log`; `sim\logs\tb_sn74ls283_max.log` | 805a400a98f2dbd4ec826917983f45fff20e109c |
+| L283-041 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls283_typ.log`; `sim\logs\tb_sn74ls283_max.log` | 805a400a98f2dbd4ec826917983f45fff20e109c |
+| L283-050 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls283_typ.log`; `sim\logs\tb_sn74ls283_max.log` | 805a400a98f2dbd4ec826917983f45fff20e109c |
+| L283-051 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls283_typ.log`; `sim\logs\tb_sn74ls283_max.log` | 805a400a98f2dbd4ec826917983f45fff20e109c |
 
 ## Ghi chú
 
 - Lưu ý trong máy tính 8-bit Ben Eater: ghép nối 2 con `SN74LS283` thành ALU 8 bit bằng cách nối chân `c4` (chân 9) của IC thấp sang chân `c0` (chân 7) của IC cao.
 - Do trên vỏ PDIP-16 các chân `a`, `b`, `s` xếp xen kẽ không liền kề (`s2=1, b2=2, a2=3, s1=4, a1=5, b1=6`), cần đặc biệt đối chiếu kỹ pin map khi viết testbench và khi vẽ sơ đồ KiCad.
+- Pin map đã được đối chiếu PASS giữa plan, tên port RTL và mapping testbench: `s2=1`, `b2=2`, `a2=3`, `s1=4`, `a1=5`, `b1=6`, `c0=7`, `GND=8`, `c4=9`, `s4=10`, `b4=11`, `a4=12`, `s3=13`, `a3=14`, `b3=15`, `VCC=16`. Việc xác minh độc lập theo PDF TI vẫn chưa thực hiện.
+- ModelSim Intel FPGA Edition 2020.1: typical và maximum đều `562 checks`, `0 errors`; L283-011 đã duyệt đủ `512/512` vector ở cả hai profile. Log: `sim\logs\tb_sn74ls283_typ.log` và `sim\logs\tb_sn74ls283_max.log`.
+- L283-041 kiểm tra riêng trạng thái trung gian khi đường `A_i/B_i → c4` ngắn hơn đường `A_i/B_i → s_i`; điều này giữ nguyên các tiêu chí delay của plan và phản ánh độ trễ riêng trên từng đường ra.
