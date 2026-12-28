@@ -1,6 +1,6 @@
 # Test plan: `sn74ls245` (Bộ đệm/thu phát bus hai chiều 8 bit)
 
-**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** chưa chạy
+**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** đã chạy — ModelSim PASS (typical/max)
 
 ## Thông tin chung
 
@@ -41,26 +41,30 @@
 
 ## Tiêu chí đóng
 
-- [ ] Biên dịch sạch, không cảnh báo.
-- [ ] Mọi test pass, `0 errors`, dòng cuối `PASS`.
+- [x] Biên dịch sạch, không cảnh báo.
+- [x] Mọi test pass, `0 errors`, dòng cuối `PASS`.
+- [x] Pin map trong test plan khớp với chú thích chân RTL và mapping bus trong testbench.
 - [ ] Pin map, điều kiện đo và 3 bộ giá trị timing đã đối chiếu với PDF của TI (`SDLS146B`).
-- [ ] Log lưu lại, mã commit ghi vào bảng kết quả.
+- [x] Log lưu lại, mã commit ghi vào bảng kết quả.
 
 ## Kết quả
 
 | Mã test | Trạng thái | Ngày | Đường dẫn log | Mã commit |
 | :--- | :--- | :--- | :--- | :--- |
-| L245-010 | chưa chạy | | | |
-| L245-011 | chưa chạy | | | |
-| L245-012 | chưa chạy | | | |
-| L245-020 | chưa chạy | | | |
-| L245-030 | chưa chạy | | | |
-| L245-040 | chưa chạy | | | |
-| L245-041 | chưa chạy | | | |
-| L245-050 | chưa chạy | | | |
-| L245-051 | chưa chạy | | | |
+| L245-010 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls245_typ.log`; `sim\logs\tb_sn74ls245_max.log` | a45b8bf0fd274826ac9235ac5adc566e46a0785d |
+| L245-011 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls245_typ.log`; `sim\logs\tb_sn74ls245_max.log` | a45b8bf0fd274826ac9235ac5adc566e46a0785d |
+| L245-012 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls245_typ.log`; `sim\logs\tb_sn74ls245_max.log` | a45b8bf0fd274826ac9235ac5adc566e46a0785d |
+| L245-020 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls245_typ.log`; `sim\logs\tb_sn74ls245_max.log` | a45b8bf0fd274826ac9235ac5adc566e46a0785d |
+| L245-030 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls245_typ.log`; `sim\logs\tb_sn74ls245_max.log` | a45b8bf0fd274826ac9235ac5adc566e46a0785d |
+| L245-040 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls245_typ.log`; `sim\logs\tb_sn74ls245_max.log` | a45b8bf0fd274826ac9235ac5adc566e46a0785d |
+| L245-041 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls245_typ.log`; `sim\logs\tb_sn74ls245_max.log` | a45b8bf0fd274826ac9235ac5adc566e46a0785d |
+| L245-050 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls245_typ.log`; `sim\logs\tb_sn74ls245_max.log` | a45b8bf0fd274826ac9235ac5adc566e46a0785d |
+| L245-051 | PASS (ModelSim, tùy chọn) | 28/12/2026 | `sim\logs\tb_sn74ls245_typ.log`; `sim\logs\tb_sn74ls245_max.log` | a45b8bf0fd274826ac9235ac5adc566e46a0785d |
 
 ## Ghi chú
 
 - Lưu ý trong testbench Verilog: khi đảo hướng `dir`, luôn thả nổi phía nhận về `8'bzzzz_zzzz` **trước** khi bật phía truyền đối diện để tránh tự tạo tranh chấp bus giả.
 - Tên chân trên sơ đồ TI thường dùng `A1..A8`, `B1..B8`, `DIR` và `OE_n` (`ce_n`); cần giữ nhất quán tên port giữa file RTL, Testbench và Test plan này.
+- Pin map đã được đối chiếu PASS giữa plan, chú thích chân RTL và mapping bus trong testbench: `dir` pin 1, `a1..a8` pin 2..9, `GND` pin 10, `b8..b1` pin 11..18, `ce_n` pin 19, `VCC` pin 20. Đây là kiểm tra tính nhất quán trong dự án; mục xác minh theo PDF TI vẫn để riêng.
+- L245-020: trong ModelSim, `bufif1` đang hoạt động chuyển giá trị `z` ở đầu vào thành `x` ở đầu ra; testbench kiểm tra kết quả theo hành vi model như plan yêu cầu.
+- ModelSim Intel FPGA Edition 2020.1: typical và maximum đều `88 checks`, `0 errors`; tất cả test ID, gồm test tranh chấp tùy chọn L245-051, PASS. Log: `sim\logs\tb_sn74ls245_typ.log` và `sim\logs\tb_sn74ls245_max.log`.
