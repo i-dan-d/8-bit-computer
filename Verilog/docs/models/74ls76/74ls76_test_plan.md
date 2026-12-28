@@ -1,6 +1,6 @@
 # Test plan: `sn74ls76a` (2 flip-flop JK kích cạnh xuống, có Preset/Clear)
 
-**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** chưa chạy
+**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** mô phỏng PASS (ModelSim)
 
 ## Thông tin chung
 
@@ -43,25 +43,26 @@
 
 ## Tiêu chí đóng
 
-- [ ] Biên dịch sạch, không cảnh báo.
-- [ ] Mọi test pass, `0 errors`, dòng cuối `PASS`.
+- [x] Biên dịch sạch, không cảnh báo.
+- [x] Mọi test pass, `0 errors`, dòng cuối `PASS`.
 - [ ] Pin map đầy đủ (bao gồm `VCC`/`GND`), mã datasheet và giá trị timing đã đối chiếu với PDF của TI (`SDLS121`).
-- [ ] Log lưu lại, mã commit ghi vào bảng kết quả.
+- [x] Log lưu lại, mã commit ghi vào bảng kết quả.
 
 ## Kết quả
 
 | Mã test | Trạng thái | Ngày | Đường dẫn log | Mã commit |
 | :--- | :--- | :--- | :--- | :--- |
-| L76-010 | chưa chạy | | | |
-| L76-011 | chưa chạy | | | |
-| L76-012 | chưa chạy | | | |
-| L76-020 | chưa chạy | | | |
-| L76-030 | chưa chạy | | | |
-| L76-040 | chưa chạy | | | |
-| L76-041 | chưa chạy | | | |
-| L76-050 | chưa chạy | | | |
+| L76-010 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls76_typ.log`; `sim\logs\tb_sn74ls76_max.log` | 2eb5767f5c3a5ba865b3cd9ff639d586b55ffcfa |
+| L76-011 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls76_typ.log`; `sim\logs\tb_sn74ls76_max.log` | 2eb5767f5c3a5ba865b3cd9ff639d586b55ffcfa |
+| L76-012 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls76_typ.log`; `sim\logs\tb_sn74ls76_max.log` | 2eb5767f5c3a5ba865b3cd9ff639d586b55ffcfa |
+| L76-020 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls76_typ.log`; `sim\logs\tb_sn74ls76_max.log` | 2eb5767f5c3a5ba865b3cd9ff639d586b55ffcfa |
+| L76-030 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls76_typ.log`; `sim\logs\tb_sn74ls76_max.log` | 2eb5767f5c3a5ba865b3cd9ff639d586b55ffcfa |
+| L76-040 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls76_typ.log`; `sim\logs\tb_sn74ls76_max.log` | 2eb5767f5c3a5ba865b3cd9ff639d586b55ffcfa |
+| L76-041 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls76_typ.log`; `sim\logs\tb_sn74ls76_max.log` | 2eb5767f5c3a5ba865b3cd9ff639d586b55ffcfa |
+| L76-050 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls76_typ.log`; `sim\logs\tb_sn74ls76_max.log` | 2eb5767f5c3a5ba865b3cd9ff639d586b55ffcfa |
 
 ## Ghi chú
 
+- Chạy bằng ModelSim Intel FPGA Edition 2020.1: timing typical (`tPLH=15 ns`, `tPHL=15 ns`) và max (`20 ns`, `20 ns`) đều PASS, tổng cộng `296 checks`, `0 errors`. Log lưu tại `sim\logs\tb_sn74ls76_typ.log` và `sim\logs\tb_sn74ls76_max.log`.
 - Cần cập nhật lại comment số chân vật lý trong file RTL `sn74ls76a.v` cho khớp với bảng pin map trên.
 - Khi test `L76-020` có giá trị `x`, bắt buộc dùng toán tử so sánh tuyệt đối (`!==` hoặc `===`) trong testbench.
