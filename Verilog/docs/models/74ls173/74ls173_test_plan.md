@@ -1,6 +1,6 @@
 # Test plan: `sn74ls173a` (Thanh ghi 4 bit kích cạnh lên, ngõ ra 3 trạng thái)
 
-**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** chưa chạy
+**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** đã chạy — ModelSim PASS (typical/max)
 
 ## Thông tin chung
 
@@ -51,26 +51,31 @@
 
 ## Tiêu chí đóng
 
-- [ ] Biên dịch sạch, không cảnh báo.
-- [ ] Mọi test pass, `0 errors`, dòng cuối `PASS`.
+- [x] Biên dịch sạch, không cảnh báo.
+- [x] Mọi test pass, `0 errors`, dòng cuối `PASS`.
+- [x] Pin map trong test plan khớp với chú thích pin RTL và mapping bit trong testbench.
 - [ ] Pin map, điều kiện đo và 4 bộ giá trị timing đã đối chiếu với PDF của TI (`SDLS067A`).
-- [ ] Log lưu lại, mã commit ghi vào bảng kết quả.
+- [x] Log lưu lại, mã commit ghi vào bảng kết quả.
 
 ## Kết quả
 
 | Mã test | Trạng thái | Ngày | Đường dẫn log | Mã commit |
 | :--- | :--- | :--- | :--- | :--- |
-| L173-010 | chưa chạy | | | |
-| L173-011 | chưa chạy | | | |
-| L173-012 | chưa chạy | | | |
-| L173-020 | chưa chạy | | | |
-| L173-021 | chưa chạy | | | |
-| L173-030 | chưa chạy | | | |
-| L173-040 | chưa chạy | | | |
-| L173-041 | chưa chạy | | | |
-| L173-050 | chưa chạy | | | |
+| L173-010 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls173_typ.log`; `sim\logs\tb_sn74ls173_max.log` | 3cb10133e530b31224e83b103d6706c2a0ffcc4e |
+| L173-011 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls173_typ.log`; `sim\logs\tb_sn74ls173_max.log` | 3cb10133e530b31224e83b103d6706c2a0ffcc4e |
+| L173-012 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls173_typ.log`; `sim\logs\tb_sn74ls173_max.log` | 3cb10133e530b31224e83b103d6706c2a0ffcc4e |
+| L173-020 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls173_typ.log`; `sim\logs\tb_sn74ls173_max.log` | 3cb10133e530b31224e83b103d6706c2a0ffcc4e |
+| L173-021 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls173_typ.log`; `sim\logs\tb_sn74ls173_max.log` | 3cb10133e530b31224e83b103d6706c2a0ffcc4e |
+| L173-030 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls173_typ.log`; `sim\logs\tb_sn74ls173_max.log` | 3cb10133e530b31224e83b103d6706c2a0ffcc4e |
+| L173-040 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls173_typ.log`; `sim\logs\tb_sn74ls173_max.log` | 3cb10133e530b31224e83b103d6706c2a0ffcc4e |
+| L173-041 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls173_typ.log`; `sim\logs\tb_sn74ls173_max.log` | 3cb10133e530b31224e83b103d6706c2a0ffcc4e |
+| L173-050 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls173_typ.log`; `sim\logs\tb_sn74ls173_max.log` | 3cb10133e530b31224e83b103d6706c2a0ffcc4e |
 
 ## Ghi chú
 
 - Trong máy tính 8-bit Ben Eater, chân `oe1_n` và `oe2_n` trên `74LS173` của Thanh ghi A/B thường nối cố định xuống `GND` để luôn xuất giá trị ra ALU, còn ngõ ra bus đi qua `74LS245`. Khi testbench mô phỏng cần giữ test đủ cả `oe1_n`/`oe2_n` để model dùng được cho mọi khối.
 - Với các test case có trạng thái `z` (`L173-020`, `L173-041`), bắt buộc dùng toán tử so sánh tuyệt đối (`===` / `!==`).
+- Pin map đã được đối chiếu PASS giữa plan, chú thích chân RTL và mapping bit/port trong testbench: `oe1_n=1`, `oe2_n=2`, `q1..q4=3..6`, `cp_clk=7`, `GND=8`, `e1_n=9`, `e2_n=10`, `d4..d1=11..14`, `mr=15`, `VCC=16`. Đây là kiểm tra tính nhất quán trong dự án; mục xác minh theo PDF TI vẫn để riêng.
+- RTL tách delay cho `CP → Q`, `CLR → Q`, Output Enable và Output Disable; các tham số `T_PLH`/`T_PHL` chung cũ vẫn là giá trị mặc định tương thích. Timescale model là `1ns/1ps` để delay theo đơn vị ns được diễn giải đúng.
+- Theo L173-021, `z` ở dữ liệu được nạp được chuẩn hóa thành `x`; reset bất đồng bộ vẫn ưu tiên và giữ `Q=0000` khi `D`, `e1_n` hoặc `e2_n` là `x`/`z`.
+- ModelSim Intel FPGA Edition 2020.1: typical `58 checks`, maximum `60 checks`, cả hai `0 errors`; mọi test ID PASS. Log: `sim\logs\tb_sn74ls173_typ.log` và `sim\logs\tb_sn74ls173_max.log`.
