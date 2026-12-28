@@ -1,6 +1,6 @@
 # Test plan: `sn74ls161a` (Bộ đếm nhị phân đồng bộ 4 bit, modulo-16)
 
-**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** chưa chạy
+**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** đã chạy — ModelSim PASS (typical/max)
 
 ## Thông tin chung
 
@@ -48,26 +48,30 @@
 
 ## Tiêu chí đóng
 
-- [ ] Biên dịch sạch, không cảnh báo.
-- [ ] Mọi test pass, `0 errors`, dòng cuối `PASS`.
+- [x] Biên dịch sạch, không cảnh báo.
+- [x] Mọi test pass, `0 errors`, dòng cuối `PASS`.
+- [x] Pin map trong test plan khớp với chú thích pin và port trong RTL model.
 - [ ] Pin map, điều kiện đo và 4 bộ giá trị timing đã đối chiếu với datasheet Motorola (`SN54/74LS160A–163A`).
-- [ ] Log lưu lại, mã commit ghi vào bảng kết quả.
+- [x] Log lưu lại, mã commit ghi vào bảng kết quả.
 
 ## Kết quả
 
 | Mã test | Trạng thái | Ngày | Đường dẫn log | Mã commit |
 | :--- | :--- | :--- | :--- | :--- |
-| L161-010 | chưa chạy | | | |
-| L161-011 | chưa chạy | | | |
-| L161-012 | chưa chạy | | | |
-| L161-013 | chưa chạy | | | |
-| L161-020 | chưa chạy | | | |
-| L161-030 | chưa chạy | | | |
-| L161-040 | chưa chạy | | | |
-| L161-041 | chưa chạy | | | |
-| L161-050 | chưa chạy | | | |
+| L161-010 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls161_typ.log`; `sim\logs\tb_sn74ls161_max.log` | bcf4e054fc732c20a3d85059e0e2f9247bb55065 |
+| L161-011 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls161_typ.log`; `sim\logs\tb_sn74ls161_max.log` | bcf4e054fc732c20a3d85059e0e2f9247bb55065 |
+| L161-012 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls161_typ.log`; `sim\logs\tb_sn74ls161_max.log` | bcf4e054fc732c20a3d85059e0e2f9247bb55065 |
+| L161-013 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls161_typ.log`; `sim\logs\tb_sn74ls161_max.log` | bcf4e054fc732c20a3d85059e0e2f9247bb55065 |
+| L161-020 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls161_typ.log`; `sim\logs\tb_sn74ls161_max.log` | bcf4e054fc732c20a3d85059e0e2f9247bb55065 |
+| L161-030 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls161_typ.log`; `sim\logs\tb_sn74ls161_max.log` | bcf4e054fc732c20a3d85059e0e2f9247bb55065 |
+| L161-040 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls161_typ.log`; `sim\logs\tb_sn74ls161_max.log` | bcf4e054fc732c20a3d85059e0e2f9247bb55065 |
+| L161-041 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls161_typ.log`; `sim\logs\tb_sn74ls161_max.log` | bcf4e054fc732c20a3d85059e0e2f9247bb55065 |
+| L161-050 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls161_typ.log`; `sim\logs\tb_sn74ls161_max.log` | bcf4e054fc732c20a3d85059e0e2f9247bb55065 |
 
 ## Ghi chú
 
 - Lưu ý trong dự án máy tính 8-bit: `tc` chỉ phụ thuộc vào `cet` và `Q[3:0]`, **không phụ thuộc `cep`** — rất quan trọng nếu sau này nối tầng (cascade) 2 con `74LS161A`.
-- Nếu model Verilog chưa tách `specparam` riêng cho `CP → Q` và `CP → TC`, cần ghi chú rõ đang dùng bộ trường hợp xấu nhất (`tPLH = 20/35 ns`, `tPHL = 18/35 ns`).
+- Pin map đã được đối chiếu giữa test plan và chú thích chân RTL: `mr_n=1`, `cp_clk=2`, `d1..d4=3..6`, `cep=7`, `GND=8`, `pe_n=9`, `cet=10`, `q4..q1=11..14`, `tc=15`, `VCC=16`. Đây là kiểm tra tính nhất quán với model, chưa thay thế việc xác minh độc lập theo datasheet.
+- Model RTL tách delay cho `CP → Q`, `CP → TC`, `CET → TC` và `MR → Q`; các tham số `T_PLH`/`T_PHL` chung cũ vẫn là giá trị mặc định tương thích. Timescale model là `1ns/1ps` để các delay theo đơn vị datasheet ns được diễn giải đúng.
+- Theo L161-020, `z` ở dữ liệu được nạp được chuẩn hóa thành `x`; reset bất đồng bộ vẫn ưu tiên và giữ `Q=0000` khi các đầu vào khác là `x`/`z`.
+- ModelSim Intel FPGA Edition 2020.1: typical `79 checks`, maximum `81 checks`, cả hai `0 errors`; mọi test ID PASS. Log: `sim\logs\tb_sn74ls161_typ.log` và `sim\logs\tb_sn74ls161_max.log`.
