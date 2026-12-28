@@ -34,5 +34,7 @@ Mỗi test điền: pass hoặc fail, ngày, đường dẫn log, mã commit.
 Ghi chú
 • Khuôn testbench dùng lại từ 74LS00: đổi hàm tham chiếu (giá trị kiểm soát là 1, kết quả 0), bảng tra (4’b0001), pin map và bảng x/z.
 • Các cổng thừa trong phần cứng: đầu vào phải nối cố định (không nằm trong mô phỏng).
-echo null > 74ls08/74ls08_test_plan.md 74ls76/74ls76_test_plan.md 74ls86/74ls86_test_plan.md 74ls138/74ls138_test_plan.md 74ls139/74ls139_test_plan.md 74ls157/74ls157_test_plan.md 74ls161/74ls161_test_plan.md 74ls173/74ls173_test_plan.md 74ls245/74ls245_test_plan.md 74ls273/74ls273_test_plan.md 74ls283/74ls283_test_plan.md cy62256_70pc/cy62256_70pc_test_plan.md at28c64a/at28c64a_test_plan.md 
-for( %i in (74ls08 74ls76 74ls86 74ls138 74ls139 74ls157 74ls161 74ls173 74ls245 74ls273 74ls283 cy62256_70pc at28c64a)) do type nul > "%i\%i_test_plan.md"
+
+
+
+Điều kiện đo: (Vcc=5v, TA = 25'C, RL=2 kΩ, CL=15 pF)
