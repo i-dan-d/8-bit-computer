@@ -1,6 +1,6 @@
 # Test plan: `cy62256ll-70pc` (SRAM 32K × 8, bus hai chiều 8 bit)
 
-**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** chưa chạy
+**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** đã chạy — ModelSim PASS (typical/max)
 
 ## Thông tin chung
 
@@ -48,25 +48,29 @@
 
 ## Tiêu chí đóng
 
-- [ ] Biên dịch sạch, không cảnh báo.
-- [ ] Mọi test pass, `0 errors`, dòng cuối `PASS`.
+- [x] Biên dịch sạch, không cảnh báo.
+- [x] Mọi test pass, `0 errors`, dòng cuối `PASS`.
+- [x] Pin map đã đối chiếu giữa test plan, chú thích chân RTL và mapping port/bus trong testbench.
 - [ ] Pin map (PDIP-28), điều kiện đo và bộ timing Read/Write (`-70`) đã đối chiếu với PDF của Cypress (`38-05248 Rev. *C`).
-- [ ] Log lưu lại, mã commit ghi vào bảng kết quả.
+- [x] Log lưu lại, mã commit ghi vào bảng kết quả.
 
 ## Kết quả
 
 | Mã test | Trạng thái | Ngày | Đường dẫn log | Mã commit |
 | :--- | :--- | :--- | :--- | :--- |
-| M62256-010 | chưa chạy | | | |
-| M62256-011 | chưa chạy | | | |
-| M62256-012 | chưa chạy | | | |
-| M62256-020 | chưa chạy | | | |
-| M62256-030 | chưa chạy | | | |
-| M62256-040 | chưa chạy | | | |
-| M62256-041 | chưa chạy | | | |
-| M62256-050 | chưa chạy | | | |
+| M62256-010 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_cy62256ll_70pc_typ.log`; `sim\logs\tb_cy62256ll_70pc_max.log` | a33a0fe92e7d015b71c074a2251998d47053c32d |
+| M62256-011 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_cy62256ll_70pc_typ.log`; `sim\logs\tb_cy62256ll_70pc_max.log` | a33a0fe92e7d015b71c074a2251998d47053c32d |
+| M62256-012 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_cy62256ll_70pc_typ.log`; `sim\logs\tb_cy62256ll_70pc_max.log` | a33a0fe92e7d015b71c074a2251998d47053c32d |
+| M62256-020 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_cy62256ll_70pc_typ.log`; `sim\logs\tb_cy62256ll_70pc_max.log` | a33a0fe92e7d015b71c074a2251998d47053c32d |
+| M62256-030 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_cy62256ll_70pc_typ.log`; `sim\logs\tb_cy62256ll_70pc_max.log` | a33a0fe92e7d015b71c074a2251998d47053c32d |
+| M62256-040 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_cy62256ll_70pc_typ.log`; `sim\logs\tb_cy62256ll_70pc_max.log` | a33a0fe92e7d015b71c074a2251998d47053c32d |
+| M62256-041 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_cy62256ll_70pc_typ.log`; `sim\logs\tb_cy62256ll_70pc_max.log` | a33a0fe92e7d015b71c074a2251998d47053c32d |
+| M62256-050 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_cy62256ll_70pc_typ.log`; `sim\logs\tb_cy62256ll_70pc_max.log` | a33a0fe92e7d015b71c074a2251998d47053c32d |
 
 ## Ghi chú
 
 - Do bus `q1..q8` là kiểu `inout`, trong testbench luôn thả nổi driver ngoài về `8'bzzzz_zzzz` **trước** khi bật `oe_n = 0` (chế độ đọc) để tránh tranh chấp bus giả.
 - Trên vỏ PDIP-28 của `CY62256LL`, thứ tự `a1..a5` (chân 21, 23–26) nằm ở cạnh phải còn `a6..a15` (chân 1–10) nằm ở cạnh trái; cần đặc biệt đối chiếu `M62256-050` khi nối với RAM/MAR của máy tính 8-bit.
+- Pin map đã được đối chiếu PASS giữa plan, chú thích chân RTL và mapping port/bus trong testbench: `a1=21`, `a2=23`, `a3=24`, `a4=25`, `a5=26`, `a6=1`, `a7=2`, `a8=3`, `a9=4`, `a10=5`, `a11=6`, `a12=7`, `a13=8`, `a14=9`, `a15=10`, `q1..q3=11..13`, `GND=14`, `q4..q8=15..19`, `cs_n=20`, `oe_n=22`, `we_n=27`, `VCC=28`. Việc xác minh độc lập theo PDF Cypress vẫn chưa thực hiện.
+- M62256-041 phát hiện ban đầu RTL không dùng `T_HZWE`/`T_LZWE`; điều kiện đọc đổi ngõ ra trực tiếp theo `we_n`. Model đã thêm path timing riêng cho `we_n`: WE low→Hi-Z dùng `T_HZWE`, Hi-Z→đọc hợp lệ dùng `T_LZWE`. Không thay đổi các tiêu chí của test plan.
+- ModelSim Intel FPGA Edition 2020.1: typical và maximum đều `48 checks`, `0 errors`; mọi test ID PASS. Các lần chạy dùng giới hạn timing datasheet: `T_AA=70 ns`, `T_ACE=70 ns`, `T_DOE=35 ns`, `T_HZOE=T_HZCE=25 ns`, và các giới hạn ghi trong M62256-041. Log: `sim\logs\tb_cy62256ll_70pc_typ.log` và `sim\logs\tb_cy62256ll_70pc_max.log`.
