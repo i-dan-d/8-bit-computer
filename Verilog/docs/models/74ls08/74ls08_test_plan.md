@@ -1,6 +1,6 @@
 # Test plan: `sn74ls08` (4 cổng AND 2 đầu vào)
 
-**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** chưa chạy
+**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** mô phỏng PASS (ModelSim)
 
 ## Thông tin chung
 
@@ -29,25 +29,26 @@
 
 ## Tiêu chí đóng
 
-- [ ] Biên dịch sạch, không cảnh báo.
-- [ ] Mọi test pass, `0 errors`, dòng cuối `PASS`.
+- [x] Biên dịch sạch, không cảnh báo.
+- [x] Mọi test pass, `0 errors`, dòng cuối `PASS`.
 - [ ] Pin map, điều kiện đo và giá trị timing đã đối chiếu với PDF của TI (`SDLS033`).
-- [ ] Log lưu lại, mã commit ghi vào bảng kết quả.
+- [x] Log lưu lại, mã commit ghi vào bảng kết quả.
 
 ## Kết quả
 
 | Mã test | Trạng thái | Ngày | Đường dẫn log | Mã commit |
 | :--- | :--- | :--- | :--- | :--- |
-| L08-010 | chưa chạy | | | |
-| L08-011 | chưa chạy | | | |
-| L08-020 | chưa chạy | | | |
-| L08-030 | chưa chạy | | | |
-| L08-040 | chưa chạy | | | |
-| L08-041 | chưa chạy | | | |
-| L08-042 | chưa chạy | | | |
-| L08-050 | chưa chạy | | | |
+| L08-010 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls08_typ.log`; `sim\logs\tb_sn74ls08_max.log` | a888c0b19e3bc74aa87e30b3e67cdbfc44748827 |
+| L08-011 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls08_typ.log`; `sim\logs\tb_sn74ls08_max.log` | a888c0b19e3bc74aa87e30b3e67cdbfc44748827 |
+| L08-020 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls08_typ.log`; `sim\logs\tb_sn74ls08_max.log` | a888c0b19e3bc74aa87e30b3e67cdbfc44748827 |
+| L08-030 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls08_typ.log`; `sim\logs\tb_sn74ls08_max.log` | a888c0b19e3bc74aa87e30b3e67cdbfc44748827 |
+| L08-040 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls08_typ.log`; `sim\logs\tb_sn74ls08_max.log` | a888c0b19e3bc74aa87e30b3e67cdbfc44748827 |
+| L08-041 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls08_typ.log`; `sim\logs\tb_sn74ls08_max.log` | a888c0b19e3bc74aa87e30b3e67cdbfc44748827 |
+| L08-042 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls08_typ.log`; `sim\logs\tb_sn74ls08_max.log` | a888c0b19e3bc74aa87e30b3e67cdbfc44748827 |
+| L08-050 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls08_typ.log`; `sim\logs\tb_sn74ls08_max.log` | a888c0b19e3bc74aa87e30b3e67cdbfc44748827 |
 
 ## Ghi chú
 
+- Chạy bằng ModelSim Intel FPGA Edition 2020.1: timing typical (`tPLH=17.5 ns`, `tPHL=12 ns`) và max (`27 ns`, `19 ns`) đều PASS, tổng cộng `1248 checks`, `0 errors`. Log lưu tại `sim\logs\tb_sn74ls08_typ.log` và `sim\logs\tb_sn74ls08_max.log`.
 - Khuôn testbench dùng lại từ `sn74ls02`: đổi bảng tra thành `4'b1000`, giá trị kiểm soát từ `1` sang `0`, cập nhật pin map và cặp delay `tPLH = 17.5/27 ns`, `tPHL = 12/19 ns`.
 - Các cổng thừa trong phần cứng: đầu vào phải nối cố định lên `VCC` hoặc `GND` (không nằm trong mô phỏng).
