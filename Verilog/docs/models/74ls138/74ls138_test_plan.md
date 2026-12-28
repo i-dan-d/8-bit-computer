@@ -1,6 +1,6 @@
 # Test plan: `sn74ls138` (Bộ giải mã 3-đến-8, đầu ra tích cực mức thấp)
 
-**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** chưa chạy
+**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** mô phỏng PASS (ModelSim)
 
 ## Thông tin chung
 
@@ -41,25 +41,26 @@
 
 ## Tiêu chí đóng
 
-- [ ] Biên dịch sạch, không cảnh báo.
-- [ ] Mọi test pass, `0 errors`, dòng cuối `PASS`.
+- [x] Biên dịch sạch, không cảnh báo.
+- [x] Mọi test pass, `0 errors`, dòng cuối `PASS`.
 - [ ] Pin map, điều kiện đo và 4 bộ giá trị timing đã đối chiếu với PDF của TI (`SDLS014`).
-- [ ] Log lưu lại, mã commit ghi vào bảng kết quả.
+- [x] Log lưu lại, mã commit ghi vào bảng kết quả.
 
 ## Kết quả
 
 | Mã test | Trạng thái | Ngày | Đường dẫn log | Mã commit |
 | :--- | :--- | :--- | :--- | :--- |
-| L138-010 | chưa chạy | | | |
-| L138-011 | chưa chạy | | | |
-| L138-012 | chưa chạy | | | |
-| L138-020 | chưa chạy | | | |
-| L138-030 | chưa chạy | | | |
-| L138-040 | chưa chạy | | | |
-| L138-041 | chưa chạy | | | |
-| L138-050 | chưa chạy | | | |
+| L138-010 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls138_typ.log`; `sim\logs\tb_sn74ls138_max.log` | 159b92ccadeeceac2057cf695913a66a132aba15 |
+| L138-011 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls138_typ.log`; `sim\logs\tb_sn74ls138_max.log` | 159b92ccadeeceac2057cf695913a66a132aba15 |
+| L138-012 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls138_typ.log`; `sim\logs\tb_sn74ls138_max.log` | 159b92ccadeeceac2057cf695913a66a132aba15 |
+| L138-020 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls138_typ.log`; `sim\logs\tb_sn74ls138_max.log` | 159b92ccadeeceac2057cf695913a66a132aba15 |
+| L138-030 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls138_typ.log`; `sim\logs\tb_sn74ls138_max.log` | 159b92ccadeeceac2057cf695913a66a132aba15 |
+| L138-040 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls138_typ.log`; `sim\logs\tb_sn74ls138_max.log` | 159b92ccadeeceac2057cf695913a66a132aba15 |
+| L138-041 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls138_typ.log`; `sim\logs\tb_sn74ls138_max.log` | 159b92ccadeeceac2057cf695913a66a132aba15 |
+| L138-050 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls138_typ.log`; `sim\logs\tb_sn74ls138_max.log` | 159b92ccadeeceac2057cf695913a66a132aba15 |
 
 ## Ghi chú
 
-- Lưu ý trong model Verilog nếu chỉ dùng 1 bộ delay chung trong khối `specify` thay vì tách 2/3 levels, nên ghi rõ đang dùng bộ trường hợp xấu nhất (max của 2/3 levels tương ứng).
+- RTL model tách delay theo từng đường trong `specify`: `a1/a2` và `e3` dùng bộ 2 levels; `a3` và `e_n1/e_n2` dùng bộ 3 levels. Các tham số `T_PLH`/`T_PHL` chung cũ vẫn làm giá trị mặc định tương thích; tham số từng đường có thể override riêng.
+- Chạy bằng ModelSim Intel FPGA Edition 2020.1: cả bốn bộ timing typical và maximum đều PASS, mỗi profile `603 checks`, `0 errors`. Log lưu tại `sim\logs\tb_sn74ls138_typ.log` và `sim\logs\tb_sn74ls138_max.log`.
 - Tên chân trên sơ đồ TI thường dùng `A, B, C` (`a1, a2, a3`), `G1, G2A_n, G2B_n` (`e3, e_n1, e_n2`) và `Y0..Y7` (`o_n1..o_n8`); cần giữ nhất quán tên port giữa file RTL, Testbench và Test plan này.
