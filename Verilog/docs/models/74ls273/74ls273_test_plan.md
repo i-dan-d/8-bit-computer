@@ -1,6 +1,6 @@
 # Test plan: `sn74ls273` (8 flip-flop D kích cạnh lên, xóa bất đồng bộ)
 
-**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** chưa chạy
+**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** đã chạy — ModelSim PASS (typical/max)
 
 ## Thông tin chung
 
@@ -38,25 +38,29 @@
 
 ## Tiêu chí đóng
 
-- [ ] Biên dịch sạch, không cảnh báo.
-- [ ] Mọi test pass, `0 errors`, dòng cuối `PASS`.
+- [x] Biên dịch sạch, không cảnh báo.
+- [x] Mọi test pass, `0 errors`, dòng cuối `PASS`.
+- [x] Pin map trong test plan khớp với chú thích pin RTL và mapping bit/port trong testbench.
 - [ ] Pin map, điều kiện đo và 2 bộ giá trị timing đã đối chiếu với PDF của TI (`SDLS090`).
-- [ ] Log lưu lại, mã commit ghi vào bảng kết quả.
+- [x] Log lưu lại, mã commit ghi vào bảng kết quả.
 
 ## Kết quả
 
 | Mã test | Trạng thái | Ngày | Đường dẫn log | Mã commit |
 | :--- | :--- | :--- | :--- | :--- |
-| L273-010 | chưa chạy | | | |
-| L273-011 | chưa chạy | | | |
-| L273-012 | chưa chạy | | | |
-| L273-020 | chưa chạy | | | |
-| L273-030 | chưa chạy | | | |
-| L273-040 | chưa chạy | | | |
-| L273-041 | chưa chạy | | | |
-| L273-050 | chưa chạy | | | |
+| L273-010 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls273_typ.log`; `sim\logs\tb_sn74ls273_max.log` | 4b4a21805b93fafbb688399b40a56c862b7dde0c |
+| L273-011 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls273_typ.log`; `sim\logs\tb_sn74ls273_max.log` | 4b4a21805b93fafbb688399b40a56c862b7dde0c |
+| L273-012 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls273_typ.log`; `sim\logs\tb_sn74ls273_max.log` | 4b4a21805b93fafbb688399b40a56c862b7dde0c |
+| L273-020 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls273_typ.log`; `sim\logs\tb_sn74ls273_max.log` | 4b4a21805b93fafbb688399b40a56c862b7dde0c |
+| L273-030 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls273_typ.log`; `sim\logs\tb_sn74ls273_max.log` | 4b4a21805b93fafbb688399b40a56c862b7dde0c |
+| L273-040 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls273_typ.log`; `sim\logs\tb_sn74ls273_max.log` | 4b4a21805b93fafbb688399b40a56c862b7dde0c |
+| L273-041 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls273_typ.log`; `sim\logs\tb_sn74ls273_max.log` | 4b4a21805b93fafbb688399b40a56c862b7dde0c |
+| L273-050 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls273_typ.log`; `sim\logs\tb_sn74ls273_max.log` | 4b4a21805b93fafbb688399b40a56c862b7dde0c |
 
 ## Ghi chú
 
 - Lưu ý trong máy tính 8-bit: `SN74LS273` **không có chân enable/load riêng** — nếu dùng làm Output Register, bạn phải gating xung `cp_clk` (hoặc giữ ổn định dữ liệu) bên ngoài để điều khiển thời điểm chốt.
 - Trên sơ đồ TI, `mr_n` là `CLR` (active-low) và `cp_clk` là `CLK`; cần giữ nhất quán tên port giữa file RTL, Testbench và Test plan này.
+- Pin map đã được đối chiếu PASS giữa plan, chú thích chân RTL và mapping bit/port trong testbench: `mr_n` pin 1, `q1=2/d1=3`, `d2=4/q2=5`, `q3=6/d3=7`, `d4=8/q4=9`, `GND=10`, `cp_clk=11`, `q5=12/d5=13`, `d6=14/q6=15`, `q7=16/d7=17`, `d8=18/q8=19`, `VCC=20`. Mục xác minh theo PDF TI vẫn để riêng.
+- L273-020 ban đầu cho thấy RTL chép `z` từ `D` trực tiếp vào thanh ghi, làm `Q` của một flip-flop trông như đang high-Z. Vì 74LS273 không có ngõ ra tri-state, model hiện chuẩn hóa mẫu `x`/`z` được chốt thành `x`; yêu cầu test plan không thay đổi.
+- ModelSim Intel FPGA Edition 2020.1: typical và maximum đều `69 checks`, `0 errors`; mọi test ID PASS. Log: `sim\logs\tb_sn74ls273_typ.log` và `sim\logs\tb_sn74ls273_max.log`.
