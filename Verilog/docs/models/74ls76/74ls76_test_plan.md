@@ -45,7 +45,8 @@
 
 - [x] Biên dịch sạch, không cảnh báo.
 - [x] Mọi test pass, `0 errors`, dòng cuối `PASS`.
-- [ ] Pin map đầy đủ (bao gồm `VCC`/`GND`), mã datasheet và giá trị timing đã đối chiếu với PDF của TI (`SDLS121`).
+- [x] Test plan liệt kê pin map của cả hai FF, bao gồm `VCC=5` và `GND=13`.
+- [x] Pin map, mã datasheet và giá trị timing đã được đối chiếu với PDF của TI (`SDLS121`).
 - [x] Log lưu lại, mã commit ghi vào bảng kết quả.
 
 ## Kết quả
@@ -64,5 +65,5 @@
 ## Ghi chú
 
 - Chạy bằng ModelSim Intel FPGA Edition 2020.1: timing typical (`tPLH=15 ns`, `tPHL=15 ns`) và max (`20 ns`, `20 ns`) đều PASS, tổng cộng `296 checks`, `0 errors`. Log lưu tại `sim\logs\tb_sn74ls76_typ.log` và `sim\logs\tb_sn74ls76_max.log`.
-- Cần cập nhật lại comment số chân vật lý trong file RTL `sn74ls76a.v` cho khớp với bảng pin map trên.
+
 - Khi test `L76-020` có giá trị `x`, bắt buộc dùng toán tử so sánh tuyệt đối (`!==` hoặc `===`) trong testbench.
