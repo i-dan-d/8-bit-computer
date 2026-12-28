@@ -1,6 +1,6 @@
 # Test plan: `sn74ls139a` (2 bộ giải mã 2-đến-4 độc lập, đầu ra tích cực mức thấp)
 
-**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** chưa chạy
+**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** mô phỏng PASS (ModelSim)
 
 ## Thông tin chung
 
@@ -41,25 +41,26 @@
 
 ## Tiêu chí đóng
 
-- [ ] Biên dịch sạch, không cảnh báo.
-- [ ] Mọi test pass, `0 errors`, dòng cuối `PASS`.
+- [x] Biên dịch sạch, không cảnh báo.
+- [x] Mọi test pass, `0 errors`, dòng cuối `PASS`.
 - [ ] Pin map, điều kiện đo và 3 bộ giá trị timing đã đối chiếu với PDF của TI (`SDLS013A`).
-- [ ] Log lưu lại, mã commit ghi vào bảng kết quả.
+- [x] Log lưu lại, mã commit ghi vào bảng kết quả.
 
 ## Kết quả
 
 | Mã test | Trạng thái | Ngày | Đường dẫn log | Mã commit |
 | :--- | :--- | :--- | :--- | :--- |
-| L139-010 | chưa chạy | | | |
-| L139-011 | chưa chạy | | | |
-| L139-012 | chưa chạy | | | |
-| L139-020 | chưa chạy | | | |
-| L139-030 | chưa chạy | | | |
-| L139-040 | chưa chạy | | | |
-| L139-041 | chưa chạy | | | |
-| L139-050 | chưa chạy | | | |
+| L139-010 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls139_typ.log`; `sim\logs\tb_sn74ls139_max.log` | dc1887e54830629f65b0c55c339bcfb88b76dd95 |
+| L139-011 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls139_typ.log`; `sim\logs\tb_sn74ls139_max.log` | dc1887e54830629f65b0c55c339bcfb88b76dd95 |
+| L139-012 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls139_typ.log`; `sim\logs\tb_sn74ls139_max.log` | dc1887e54830629f65b0c55c339bcfb88b76dd95 |
+| L139-020 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls139_typ.log`; `sim\logs\tb_sn74ls139_max.log` | dc1887e54830629f65b0c55c339bcfb88b76dd95 |
+| L139-030 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls139_typ.log`; `sim\logs\tb_sn74ls139_max.log` | dc1887e54830629f65b0c55c339bcfb88b76dd95 |
+| L139-040 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls139_typ.log`; `sim\logs\tb_sn74ls139_max.log` | dc1887e54830629f65b0c55c339bcfb88b76dd95 |
+| L139-041 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls139_typ.log`; `sim\logs\tb_sn74ls139_max.log` | dc1887e54830629f65b0c55c339bcfb88b76dd95 |
+| L139-050 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls139_typ.log`; `sim\logs\tb_sn74ls139_max.log` | dc1887e54830629f65b0c55c339bcfb88b76dd95 |
 
 ## Ghi chú
 
-- Lưu ý trong model Verilog nếu chỉ dùng 1 bộ delay chung trong khối `specify` thay vì tách 2/3 levels, nên ghi chú rõ đang dùng bộ trường hợp xấu nhất (`tPLH = 18/29 ns`, `tPHL = 25/38 ns`).
+- Model tách delay trong `specify`: `a` (LSB) được gán bộ 2 levels, `b` (MSB) bộ 3 levels, `e_n` bộ Enable 2 levels. Các tham số chung `T_PLH`/`T_PHL` cũ vẫn làm giá trị mặc định tương thích; cần đối chiếu phân nhóm chân với PDF TI trước khi đánh dấu checklist.
+- Chạy bằng ModelSim Intel FPGA Edition 2020.1: cả ba bộ timing typical (`13/22`, `18/25`, `16/21 ns`) và maximum (`20/33`, `29/38`, `24/32 ns`) đều PASS, mỗi profile `576 checks`, `0 errors`. Log lưu tại `sim\logs\tb_sn74ls139_typ.log` và `sim\logs\tb_sn74ls139_max.log`.
 - Nửa 1 và nửa 2 có thứ tự đánh chân đối xứng nhau qua hai cạnh vỏ PDIP-16; cần đặc biệt cẩn thận khi gán pin map cho `o2_1..o2_4` và cặp `a2/b2`.
