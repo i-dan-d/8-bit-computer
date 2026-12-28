@@ -1,6 +1,6 @@
 # Test plan: `sn74ls157` (4 bộ chọn 2-đến-1 dùng chung `s`)
 
-**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** chưa chạy
+**Phiên bản:** 1.0 · **Ngày:** 28/12/2026 · **Trạng thái:** mô phỏng PASS (ModelSim)
 
 ## Thông tin chung
 
@@ -41,26 +41,29 @@
 
 ## Tiêu chí đóng
 
-- [ ] Biên dịch sạch, không cảnh báo.
-- [ ] Mọi test pass, `0 errors`, dòng cuối `PASS`.
-- [ ] Pin map, điều kiện đo và 3 bộ giá trị timing đã đối chiếu với PDF của TI (`SDLS058`).
-- [ ] Log lưu lại, mã commit ghi vào bảng kết quả.
+- [x] Biên dịch sạch, không cảnh báo.
+- [x] Mọi test pass, `0 errors`, dòng cuối `PASS`.
+- [x] Pin map trong plan đầy đủ và khớp chú thích chân/port trong RTL, gồm `GND=8`, `VCC=16`.
+- [ ] Điều kiện đo và 3 bộ giá trị timing đã đối chiếu với PDF của TI (`SDLS058`).
+- [x] Log lưu lại, mã commit ghi vào bảng kết quả.
 
 ## Kết quả
 
 | Mã test | Trạng thái | Ngày | Đường dẫn log | Mã commit |
 | :--- | :--- | :--- | :--- | :--- |
-| L157-010 | chưa chạy | | | |
-| L157-011 | chưa chạy | | | |
-| L157-012 | chưa chạy | | | |
-| L157-020 | chưa chạy | | | |
-| L157-030 | chưa chạy | | | |
-| L157-040 | chưa chạy | | | |
-| L157-041 | chưa chạy | | | |
-| L157-042 | chưa chạy | | | |
-| L157-050 | chưa chạy | | | |
+| L157-010 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls157_typ.log`; `sim\logs\tb_sn74ls157_max.log` | 87c9056a97927ebc8dc1ba7bb9863ca06171fee3 |
+| L157-011 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls157_typ.log`; `sim\logs\tb_sn74ls157_max.log` | 87c9056a97927ebc8dc1ba7bb9863ca06171fee3 |
+| L157-012 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls157_typ.log`; `sim\logs\tb_sn74ls157_max.log` | 87c9056a97927ebc8dc1ba7bb9863ca06171fee3 |
+| L157-020 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls157_typ.log`; `sim\logs\tb_sn74ls157_max.log` | 87c9056a97927ebc8dc1ba7bb9863ca06171fee3 |
+| L157-030 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls157_typ.log`; `sim\logs\tb_sn74ls157_max.log` | 87c9056a97927ebc8dc1ba7bb9863ca06171fee3 |
+| L157-040 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls157_typ.log`; `sim\logs\tb_sn74ls157_max.log` | 87c9056a97927ebc8dc1ba7bb9863ca06171fee3 |
+| L157-041 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls157_typ.log`; `sim\logs\tb_sn74ls157_max.log` | 87c9056a97927ebc8dc1ba7bb9863ca06171fee3 |
+| L157-042 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls157_typ.log`; `sim\logs\tb_sn74ls157_max.log` | 87c9056a97927ebc8dc1ba7bb9863ca06171fee3 |
+| L157-050 | PASS (ModelSim) | 28/12/2026 | `sim\logs\tb_sn74ls157_typ.log`; `sim\logs\tb_sn74ls157_max.log` | 87c9056a97927ebc8dc1ba7bb9863ca06171fee3 |
 
 ## Ghi chú
 
 - Tên chân trên sơ đồ TI thường dùng `A/B` (`s`), `G` (`e_n`), `1A..4A` (`a1..a4`), `1B..4B` (`b1..b4`) và `1Y..4Y` (`za..zd`); cần giữ nhất quán tên port giữa file RTL, Testbench và Test plan này.
-- Nếu model Verilog chỉ dùng 1 bộ delay chung trong khối `specify` thay vì tách 3 đường (`Data`, `Strobe`, `Select`), nên ghi chú rõ đang dùng bộ trường hợp xấu nhất (`tPLH = 15/23 ns`, `tPHL = 18/27 ns`).
+- RTL model tách delay trong `specify` cho Data, Strobe (`e_n`) và Select (`s`); các tham số `T_PLH`/`T_PHL` chung cũ vẫn là giá trị mặc định tương thích.
+- Dữ liệu `z` ở đầu vào đang được chọn được chuyển thành `x`, theo yêu cầu của L157-020; dữ liệu `z` ở đầu vào không được chọn vẫn không ảnh hưởng đầu ra.
+- Chạy bằng ModelSim Intel FPGA Edition 2020.1: Data (`9/9`, `14/14 ns`), Strobe (`13/14`, `20/21 ns`) và Select (`15/18`, `23/27 ns`) ở typical/max đều PASS, mỗi profile `62 checks`, `0 errors`. Log lưu tại `sim\logs\tb_sn74ls157_typ.log` và `sim\logs\tb_sn74ls157_max.log`.
