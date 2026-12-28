@@ -11,6 +11,7 @@ description: Create, compile, simulate, log, and document self-checking Verilog 
 2. Map each test-plan ID to stimulus, expected results, and check counts. Confirm port names and pin mapping against the model.
 3. Build an independent expected-value function from the functional table; do not copy the model's gate expression as the sole oracle.
 4. Preserve unrelated worktree changes and existing test-plan content.
+5. Treat the approved test plan as the acceptance source of truth. Do not weaken, skip, reinterpret, or change planned stimulus, expected values, timing, or test IDs to obtain PASS.
 
 ## Testbench requirements
 
@@ -36,6 +37,8 @@ vsim -c work.tb_<module> -GTPLH=<max-rise-ns> -GTPHL=<max-fall-ns> -do "run -all
 ```
 
 The compile must report zero errors and warnings. Both timing profiles must report every planned test ID passing, zero errors, and a final PASS line. Confirm the expected log files were created and contain the summary.
+
+If a test fails, stop and report the failing test ID, observed result, and log location. Compare the failure against the corresponding test-plan requirement before proposing any change. Never alter the testbench or plan just to make the result PASS; get the user's approval before changing an ambiguous or incorrect plan requirement.
 
 ## Finish and handoff
 
