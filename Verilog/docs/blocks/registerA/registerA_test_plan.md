@@ -263,17 +263,17 @@ Các trường hợp `x`/`z` ở dữ liệu bus chỉ được dùng trong test
 
 | Mã test | Trạng thái | Ngày | Đường dẫn log | Commit |
 |---|---|---|---|---|
-| RA-010 | PASS zero/typ/max | 31/12/2026 | `sim/logs/registerA_zero.log`, `sim/logs/registerA_typ.log`, `sim/logs/registerA_max.log` | — |
-| RA-020 | PASS zero/typ/max | 31/12/2026 | `sim/logs/registerA_zero.log`, `sim/logs/registerA_typ.log`, `sim/logs/registerA_max.log` | — |
-| RA-021 | PASS zero/typ/max | 31/12/2026 | `sim/logs/registerA_zero.log`, `sim/logs/registerA_typ.log`, `sim/logs/registerA_max.log` | — |
-| RA-030 | PASS zero/typ/max | 31/12/2026 | `sim/logs/registerA_zero.log`, `sim/logs/registerA_typ.log`, `sim/logs/registerA_max.log` | — |
-| RA-040 | PASS zero/typ/max | 31/12/2026 | `sim/logs/registerA_zero.log`, `sim/logs/registerA_typ.log`, `sim/logs/registerA_max.log` | — |
-| RA-050 | PASS zero/typ/max | 31/12/2026 | `sim/logs/registerA_zero.log`, `sim/logs/registerA_typ.log`, `sim/logs/registerA_max.log` | — |
-| RA-060 | PASS zero/typ/max | 31/12/2026 | `sim/logs/registerA_zero.log`, `sim/logs/registerA_typ.log`, `sim/logs/registerA_max.log` | — |
-| RA-070 | PASS zero/typ/max | 31/12/2026 | `sim/logs/registerA_zero.log`, `sim/logs/registerA_typ.log`, `sim/logs/registerA_max.log` | — |
-| RA-080 | PASS zero/typ/max | 31/12/2026 | `sim/logs/registerA_zero.log`, `sim/logs/registerA_typ.log`, `sim/logs/registerA_max.log` | — |
-| RA-090 | PASS zero/typ/max | 31/12/2026 | `sim/logs/registerA_zero.log`, `sim/logs/registerA_typ.log`, `sim/logs/registerA_max.log` | — |
-| RA-100 | PASS zero/typ/max | 31/12/2026 | `sim/logs/registerA_zero.log`, `sim/logs/registerA_typ.log`, `sim/logs/registerA_max.log` | — |
+| RA-010 | PASS zero/typ/max | 31/12/2026 | `sim/logs/registerA_zero.log`, `sim/logs/registerA_typ.log`, `sim/logs/registerA_max.log` | `9ec0995` |
+| RA-020 | PASS zero/typ/max | 31/12/2026 | `sim/logs/registerA_zero.log`, `sim/logs/registerA_typ.log`, `sim/logs/registerA_max.log` | `9ec0995` |
+| RA-021 | PASS zero/typ/max | 31/12/2026 | `sim/logs/registerA_zero.log`, `sim/logs/registerA_typ.log`, `sim/logs/registerA_max.log` | `9ec0995` |
+| RA-030 | PASS zero/typ/max | 31/12/2026 | `sim/logs/registerA_zero.log`, `sim/logs/registerA_typ.log`, `sim/logs/registerA_max.log` | `9ec0995` |
+| RA-040 | PASS zero/typ/max | 31/12/2026 | `sim/logs/registerA_zero.log`, `sim/logs/registerA_typ.log`, `sim/logs/registerA_max.log` | `9ec0995` |
+| RA-050 | PASS zero/typ/max | 31/12/2026 | `sim/logs/registerA_zero.log`, `sim/logs/registerA_typ.log`, `sim/logs/registerA_max.log` | `9ec0995` |
+| RA-060 | PASS zero/typ/max | 31/12/2026 | `sim/logs/registerA_zero.log`, `sim/logs/registerA_typ.log`, `sim/logs/registerA_max.log` | `9ec0995` |
+| RA-070 | PASS zero/typ/max | 31/12/2026 | `sim/logs/registerA_zero.log`, `sim/logs/registerA_typ.log`, `sim/logs/registerA_max.log` | `9ec0995` |
+| RA-080 | PASS zero/typ/max | 31/12/2026 | `sim/logs/registerA_zero.log`, `sim/logs/registerA_typ.log`, `sim/logs/registerA_max.log` | `9ec0995` |
+| RA-090 | PASS zero/typ/max | 31/12/2026 | `sim/logs/registerA_zero.log`, `sim/logs/registerA_typ.log`, `sim/logs/registerA_max.log` | `9ec0995` |
+| RA-100 | PASS zero/typ/max | 31/12/2026 | `sim/logs/registerA_zero.log`, `sim/logs/registerA_typ.log`, `sim/logs/registerA_max.log` | `9ec0995` |
 
 ## Ghi chú
 

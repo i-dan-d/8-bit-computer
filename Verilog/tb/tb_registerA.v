@@ -24,9 +24,9 @@ module tb_registerA;
     assign bus = (ao_n===1'b1 && drive_enable===1'b1) ? drive_bus : 8'bzzzz_zzzz;
 
     registerA dut(
-        .bus1(bus[0]), .bus2(bus[1]), .bus3(bus[2]), .bus4(bus[3]), 
+        .bus1(bus[0]), .bus2(bus[1]), .bus3(bus[2]), .bus4(bus[3]),
         .bus5(bus[4]), .bus6(bus[5]), .bus7(bus[6]), .bus8(bus[7]),
-        .a1(a[0]), .a2(a[1]), .a3(a[2]), .a4(a[3]), 
+        .a1(a[0]), .a2(a[1]), .a3(a[2]), .a4(a[3]),
         .a5(a[4]), .a6(a[5]), .a7(a[6]), .a8(a[7]),
         .clk(clk), .clr(clr), .ao_n(ao_n), .ai_n(ai_n)
     );
@@ -53,7 +53,7 @@ module tb_registerA;
         input [7:0] drive;
         begin
             ao_n = 1'b1; drive_enable = 1'b1; ai_n=1'b0; clk=1'b0;
-            drive_bus = drive; 
+            drive_bus = drive;
             #STEP;
             clk =1'b1;
             #STEP;
@@ -154,7 +154,7 @@ module tb_registerA;
             clr = 1'b1; #STEP;
             clr = 1'b0; #STEP;
             for(vec=0; vec<256; vec = vec+1) begin
-                //LOAD 
+                //LOAD
                 load_data(id, vec);
                 //check HOLD
                 ao_n = 1'b1; ai_n=1'b1;
@@ -177,7 +177,7 @@ module tb_registerA;
             vec = 256;
             $display("| PASS | %0s | %0d/256 |", id, (vec-(errors-errors_start)/2));
         end
-            
+
     endtask
     task t_pair_opposing_values;
         input [8*8:1] id;
