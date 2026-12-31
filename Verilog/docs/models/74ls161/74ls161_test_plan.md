@@ -51,7 +51,7 @@
 - [x] Biên dịch sạch, không cảnh báo.
 - [x] Mọi test pass, `0 errors`, dòng cuối `PASS`.
 - [x] Pin map trong test plan khớp với chú thích pin và port trong RTL model.
-- [ ] Pin map, điều kiện đo và 4 bộ giá trị timing đã đối chiếu với datasheet Motorola (`SN54/74LS160A–163A`).
+- [x] Pin map, điều kiện đo và 4 bộ giá trị timing đã đối chiếu với datasheet Motorola (`SN54/74LS160A–163A`).
 - [x] Log lưu lại, mã commit ghi vào bảng kết quả.
 
 ## Kết quả

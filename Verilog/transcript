@@ -1,0 +1,8 @@
+# vsim -c work.tb_registerA -do "transcript file sim/logs/registerA_max.log; run -all; transcript file; quit -f" 
+# Start time: 15:18:04 on Dec 31,2026
+# Loading work.tb_registerA
+# Loading work.registerA
+# Loading work.sn74ls173
+# Loading work.sn74ls245
+# Loading work.sn74ls245_ch
+# transcript file sim/logs/registerA_max.log

@@ -51,7 +51,7 @@
 - [x] Biên dịch sạch, không cảnh báo.
 - [x] Mọi test pass, `0 errors`, dòng cuối `PASS`.
 - [x] Pin map đã đối chiếu giữa test plan, chú thích chân RTL và mapping port/bus trong testbench.
-- [ ] Pin map (PDIP-28), điều kiện đo và bộ timing Read/Write (`-70`) đã đối chiếu với PDF của Cypress (`38-05248 Rev. *C`).
+- [x] Pin map (PDIP-28), điều kiện đo và bộ timing Read/Write (`-70`) đã đối chiếu với PDF của Cypress (`38-05248 Rev. *C`).
 - [x] Log lưu lại, mã commit ghi vào bảng kết quả.
 
 ## Kết quả
